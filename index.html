@@ -52,9 +52,9 @@ nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
 nav a{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink2);transition:color .3s}
 nav a:hover{color:var(--ink)}
 nav .dd{position:relative}
-nav .ddb{background:none;border:0;padding:0;cursor:pointer;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:4px}
+nav .ddb{background:none;border:0;padding:0;cursor:pointer;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);transition:color .3s}
 nav .ddb i{font-style:normal;margin-left:8px;font-size:9px}
-nav .ddb:hover{color:var(--accent)}
+nav .ddb:hover,nav .dd.open .ddb{color:var(--ink)}
 nav .sub{display:none;position:absolute;top:calc(100% + 14px);left:-18px;flex-direction:column;gap:0;min-width:170px;padding:10px 0;background:var(--bg,#0c0b0a);border:1px solid var(--line)}
 nav .sub a{display:block;padding:10px 18px;color:var(--ink2)}
 nav .sub a:hover{color:var(--ink)}
@@ -122,8 +122,8 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 .label dd{margin:0}
 .label dd small{display:block;color:var(--ink2);font-size:15px}
 .label .wall p{margin:0 0 .9em;font-size:20px}
-.inq{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:6px}
-.inq:hover{color:var(--accent)}
+.inq{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--ink2);padding-bottom:6px;transition:border-color .3s}
+.inq:hover{border-bottom-color:var(--ink)}
 .inq.pp{margin-right:34px}
 @media(max-width:900px){.roomtop{grid-template-columns:1fr}.label{position:static}.plate img{max-height:none;width:100%}}
 
