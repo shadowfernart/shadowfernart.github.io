@@ -1,376 +1,274 @@
 <!doctype html>
-<html lang="vi" data-theme="dark">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Shadow Fern — Living Artwork</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
-    />
-    <link rel="stylesheet" href="hark.css" />
-    <link rel="stylesheet" href="hark-hero.css" />
-    <style>
-      /* Gallery mood: a fixed dark palette with one warm accent. */
-      :root {
-        color-scheme: dark;
-        --fill-primary-on: #0b0b0b;
-        --text-primary: #f2efe9;
-        --text-secondary: #a8a39b;
-        --fill-primary: #f2efe9;
-        --text-primary-on: #0b0b0b;
-        --fill-tertiary: #151413;
-        --stroke-primary: #f2efe929;
-        --stroke-secondary: #f2efe914;
-        --hover-wash: #f2efe90f;
-        --x-accent: #c8642a;
-        --x-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
-      }
-      :root { --x-bg: #0b0b0b; --x-doc-bg: #f2efe9; }
-      /* NỀN SÁNG: đổi màu ở đây nếu muốn */
-      :root[data-theme="light"] {
-        color-scheme: light;
-        --x-bg: #f4f1ea;
-        --fill-primary-on: #f4f1ea;
-        --text-primary: #161513;
-        --text-secondary: #5f5a52;
-        --fill-primary: #161513;
-        --text-primary-on: #f4f1ea;
-        --fill-tertiary: #e9e5dc;
-        --stroke-primary: #16151329;
-        --stroke-secondary: #16151314;
-        --hover-wash: #1615130d;
-        --x-accent: #b0551f;
-      }
-      body { background: var(--x-bg); color: var(--text-primary); transition: background 0.6s ease, color 0.6s ease; }
-      .x-theme { display: inline-flex; align-items: center; justify-content: center; width: var(--tap); height: var(--tap); border: 1px solid var(--stroke-primary); border-radius: 50%; background: transparent; color: var(--text-primary); cursor: pointer; font-size: 18px; line-height: 1; }
-      .x-theme:hover { background: var(--hover-wash); }
-      .x-shipgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 32px); margin-top: 32px; }
-      .x-shipgrid h3 { font-family: var(--x-serif); font-weight: var(--weight-regular); font-size: 24px; margin: 0 0 8px; color: var(--text-primary); }
-      .x-shipgrid p { margin: 0; color: var(--text-secondary); }
-      .x-shipgrid > div { border-top: 1px solid var(--stroke-primary); padding-top: 16px; }
-      @media (max-width: 700px) { .x-shipgrid { grid-template-columns: 1fr; } }
-      .x-studio-quote { margin-top: 32px; font-family: var(--x-serif); font-style: italic; font-size: clamp(22px, 2.6vw, 30px); color: var(--text-primary); }
-      .hero h1, .head h2, .cards h3, .x-mark, .x-quote p { font-family: var(--x-serif); font-weight: var(--weight-regular); letter-spacing: 0.01em; }
-      .hero h1 { font-size: clamp(48px, 8vw, 96px); line-height: 1; }
-      .head h2 { font-size: clamp(34px, 5vw, 56px); line-height: 1.05; }
-      .cards h3 { font-size: 26px; }
-      .section { padding-block: clamp(64px, 10vw, 128px) clamp(24px, 3vw, 40px); }
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shadow Fern — Living Artwork</title>
+<meta name="description" content="Shadow Fern, studio Living Artwork tại Sài Gòn. Tác phẩm nghệ thuật sống, độc bản, trong lồng kính.">
+<meta name="theme-color" content="#0c0b0a">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://shadowfernart.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shadow Fern">
+<meta property="og:title" content="Shadow Fern — Living Artwork">
+<meta property="og:description" content="Tác phẩm nghệ thuật sống, độc bản, trong lồng kính. Sài Gòn.">
+<meta property="og:url" content="https://shadowfernart.com/">
+<meta property="og:image" content="https://shadowfernart.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-400.woff2" crossorigin>
+<link rel="preload" as="image" href="img/whisper-frond.jpg">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-500i.woff2) format("woff2");font-weight:400 500;font-style:italic;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(fonts/montserrat-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(fonts/montserrat-500.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --bg:#0c0b0a; --bg2:#13120f; --ink:#ece6da; --ink2:#a39c90; --line:#ece6da22; --accent:#c8642a;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Montserrat",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px); --max:1320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video,iframe{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.lab{font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ink2)}
+.lab b{color:var(--ink);font-weight:500}
 
-      .x-head {
-        position: sticky; top: 0; z-index: 20;
-        display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px;
-        padding: 12px 0;
-        background: color-mix(in srgb, var(--x-bg) 82%, transparent);
-        -webkit-backdrop-filter: var(--hark-blur); backdrop-filter: var(--hark-blur);
-        border-bottom: 1px solid var(--stroke-secondary);
-      }
-      .x-brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text-primary); text-decoration: none; min-height: var(--tap); }
-      .x-brand img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 1px var(--stroke-primary); }
-      .x-mark { font-size: 22px; letter-spacing: 0.18em; }
-      .x-right { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 20px; }
-      .x-menu { display: flex; flex-wrap: wrap; gap: 4px 20px; }
-      .x-menu a { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); min-width: var(--tap); font: var(--type-small); color: var(--text-secondary); text-decoration: none; transition: color var(--dur-quick) ease; }
-      .x-menu a:hover { color: var(--text-primary); }
-      .x-lang {
-        display: inline-flex; align-items: stretch; min-height: var(--tap); padding: 3px; gap: 2px;
-        border: 1px solid var(--stroke-primary); border-radius: var(--r-pill); background: transparent; cursor: pointer;
-      }
-      .x-lang span {
-        display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: 0 10px; border-radius: var(--r-pill);
-        color: var(--text-secondary); font: var(--type-tag); letter-spacing: 0.08em;
-        transition: background var(--dur-quick) ease, color var(--dur-quick) ease;
-      }
-      .x-lang:hover span { color: var(--text-primary); }
-      .x-lang span.is-on { background: var(--fill-primary); color: var(--text-primary-on); }
-      @media (max-width: 599px) { .x-menu { gap: 0 16px; } .x-mark { font-size: 18px; } }
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .5s,border-color .5s;border-bottom:1px solid transparent}
+header.solid{background:#0c0b0ae6;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:34px;height:34px}
+.brand span{font-size:19px;letter-spacing:.32em;white-space:nowrap}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav a{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink2);transition:color .3s}
+nav a:hover{color:var(--ink)}
+.lang{white-space:nowrap;font-family:var(--sans);font-size:11px;letter-spacing:.18em;background:none;border:1px solid var(--line);color:var(--ink2);border-radius:99px;padding:8px 14px;cursor:pointer}
+.lang b{color:var(--ink);font-weight:500}
+.burger{display:none;background:none;border:0;color:var(--ink);font-family:var(--sans);font-size:11px;letter-spacing:.2em;cursor:pointer;padding:10px 0}
+@media(max-width:900px){
+  nav{position:fixed;inset:72px 0 auto 0;background:#0c0b0af7;border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px var(--pad) 20px}
+  nav a{display:block;padding:14px 0;font-size:12px}
+  .burger{display:block}
+  .brand span{font-size:15px;letter-spacing:.24em}
+  .gal{grid-template-columns:1fr;gap:48px}.gal figure:nth-child(even){margin-top:0}
+}
 
-      .x-primary { background: var(--x-accent); border-color: var(--x-accent); color: #fff; }
-      .x-primary[target="_blank"]::after { color: #fff; }
-      .hero .links { margin-top: 20px; }
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:end}
+.hero .txt{padding:0 var(--pad) clamp(56px,10vh,120px) max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));position:relative;z-index:2}
+.hero h1{font-weight:400;font-size:clamp(56px,9vw,128px);line-height:.95;margin:18px 0 22px;letter-spacing:.005em}
+.hero p.line{font-style:italic;font-size:clamp(20px,2vw,26px);color:var(--ink2);max-width:22em;margin:0}
+.hero .ph{height:100svh;position:relative;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,#0c0b0a00 22%)}
+.scroll{display:none}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero .ph{position:absolute;inset:0;height:auto}
+  .hero .ph:after{background:linear-gradient(0deg,var(--bg) 8%,#0c0b0a99 45%,#0c0b0a33 100%)}
+  .hero .txt{padding-bottom:96px}
+}
 
-      .x-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); margin: 0; align-items: start; }
-      .x-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      @media (max-width: 700px) { .x-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .x-grid--3 > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
-      .x-grid figure { margin: 0; }
-      .x-grid img { display: block; width: 100%; height: auto; border-radius: var(--r-m); }
-      /* Ảnh detail luôn cùng khung 4:5 (đổi 4 / 5 thành 1 / 1 nếu muốn vuông) */
-      .x-detail img { aspect-ratio: 4 / 5; object-fit: cover; height: auto; }
-      .x-video { margin: clamp(24px, 4vw, 48px) auto; max-width: 420px; }
-      .x-video__frame { position: relative; aspect-ratio: 9 / 16; border-radius: var(--r-m); overflow: hidden; background: #000; }
-      .x-video--loop .x-video__frame { aspect-ratio: 2 / 3; }
-      .x-video__frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-      .x-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-      .x-video figcaption { font-size: var(--size-caption); color: var(--text-secondary); padding: 10px 4px 0; text-align: center; }
-      .x-grid figcaption { font-size: var(--size-caption); color: var(--text-secondary); padding: 10px 4px 0; }
-      .x-doc img { background: #f2efe9; }
+/* sections */
+section{padding:clamp(96px,14vw,200px) 0}
+.stmt{max-width:820px;margin:0 auto;text-align:center}
+.stmt p{font-size:clamp(23px,2.4vw,31px);line-height:1.5;margin:0 0 1.1em}
+.stmt p:first-of-type{font-size:clamp(28px,3.2vw,42px);line-height:1.3}
+.stmt .lab{display:block;margin-bottom:44px}
+.two{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,110px);align-items:start}
+.two h2,.h2{font-weight:400;font-size:clamp(36px,4.6vw,60px);line-height:1.08;margin:18px 0 0}
+.prose p{margin:0 0 1.1em;font-size:clamp(19px,1.6vw,22px)}
+.prose p.en{font-style:italic;color:var(--ink2)}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 
-      .x-work { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
-      .x-work .prose p:first-child { font-family: var(--x-serif); font-size: clamp(22px, 2.4vw, 28px); line-height: 1.3; }
-      .x-work .breakdown { margin-top: 28px; }
-      .x-avail { margin-top: 20px; font: var(--type-small); color: var(--text-secondary); }
-      .x-avail b { color: var(--text-primary); font-weight: var(--weight-medium); }
-      .x-work .links { margin-top: 16px; }
-      @media (max-width: 900px) { .x-work { grid-template-columns: 1fr; } }
+/* collection */
+.colhead{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(64px,8vw,120px)}
+.colhead p{max-width:30em;color:var(--ink2);margin:0;font-size:20px}
+.room{padding:clamp(64px,8vw,120px) 0;border-top:1px solid var(--line)}
+.roomtop{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,96px);align-items:start}
+.plate{display:flex;justify-content:center}
+.plate img{max-height:92vh;width:auto;object-fit:contain}
+.label{position:sticky;top:110px}
+.label .no{display:block;margin-bottom:28px}
+.label h3{font-weight:400;font-size:clamp(46px,5vw,72px);letter-spacing:.06em;line-height:1;margin:0 0 6px}
+.label .by{font-style:italic;color:var(--ink2);font-size:21px;margin:0 0 30px}
+.label dl{margin:0 0 34px;display:grid;grid-template-columns:auto 1fr;gap:10px 22px;font-size:17px;line-height:1.45}
+.label dt{font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);padding-top:5px}
+.label dd{margin:0}
+.label dd small{display:block;color:var(--ink2);font-size:15px}
+.label .wall p{margin:0 0 .9em;font-size:20px}
+.inq{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:6px}
+.inq:hover{color:var(--accent)}
+@media(max-width:900px){.roomtop{grid-template-columns:1fr}.label{position:static}.plate img{max-height:none;width:100%}}
 
-      .x-spec { margin-top: 24px; border-top: 1px solid var(--stroke-primary); border-bottom: 1px solid var(--stroke-primary); }
-      .x-spec__sum {
-        display: flex; align-items: center; justify-content: space-between; gap: 16px;
-        min-height: var(--tap); padding: 8px 0; cursor: pointer; list-style: none;
-        font: var(--type-small); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary);
-        transition: color var(--dur-quick) ease;
-      }
-      .x-spec__sum::-webkit-details-marker { display: none; }
-      .x-spec__sum::after { content: "+"; font: var(--type-body); color: var(--x-accent); transition: transform var(--dur-quick) var(--ease-out); }
-      .x-spec[open] > .x-spec__sum::after { transform: rotate(45deg); }
-      .x-spec__sum:hover, .x-spec[open] > .x-spec__sum { color: var(--text-primary); }
-      .x-spec__sum:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 2px; border-radius: 4px; }
-      .x-spec__body { padding: 4px 0 20px; }
-      .x-spec__group + .x-spec__group { margin-top: 24px; }
-      .x-spec__title { margin: 0 0 4px; font: var(--type-tag); letter-spacing: 0.08em; text-transform: uppercase; color: var(--x-accent); }
-      .x-spec .breakdown { margin-top: 0; }
-      .x-spec dd { text-align: right; }
-      .band img { height: auto; max-height: 640px; }
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,48px);margin-top:clamp(64px,8vw,120px)}
+.gal figure{margin:0}
+.gal figure:nth-child(even){margin-top:clamp(40px,10vw,160px)}
+.gal img{width:100%;height:auto;background:var(--bg2)}
+figcaption{font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var(--ink2);margin-top:14px;line-height:1.6}
+.film{margin-top:clamp(64px,8vw,120px)}
+.film .frame{position:relative;background:#000}
+.film .yt{aspect-ratio:16/9}
+.film .yt iframe,.film .yt button{position:absolute;inset:0;width:100%;height:100%;border:0}
+.film .yt button{background:#000 center/cover no-repeat;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.film .yt button span{width:76px;height:76px;border-radius:50%;border:1px solid #ece6da99;display:flex;align-items:center;justify-content:center;background:#0008}
+.film .yt button span:before{content:"";border-left:16px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.film video{width:100%;max-height:88vh;object-fit:contain;margin:0 auto}
+.insitu{margin-top:clamp(64px,8vw,120px);display:grid;grid-template-columns:4fr 7fr;gap:clamp(24px,5vw,80px);align-items:end}
+.insitu img{width:100%}
+@media(max-width:900px){.insitu{grid-template-columns:1fr}}
+details.spec{margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details.spec summary{list-style:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;align-items:center}
+details.spec summary::-webkit-details-marker{display:none}
+details.spec summary:after{content:"+";font-family:var(--sans);font-size:20px;color:var(--ink2);transition:transform .3s}
+details.spec[open] summary:after{transform:rotate(45deg)}
+.specgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 64px;padding:8px 0 40px}
+.specgrid div{display:grid;grid-template-columns:190px 1fr;gap:16px;font-style:italic;font-size:18px}
+.specgrid span{font-family:var(--sans);font-style:normal;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);padding-top:6px}
+@media(max-width:900px){.specgrid{grid-template-columns:1fr}.specgrid div{grid-template-columns:140px 1fr}}
 
-      .x-quote { padding-block: clamp(80px, 14vw, 176px); border-top: 1px solid var(--stroke-secondary); text-align: center; }
-      .x-quote p { font-size: clamp(36px, 6vw, 72px); line-height: 1.1; font-style: italic; text-wrap: balance; }
-      .x-quote p::after { content: ""; display: block; width: 40px; height: 2px; margin: 32px auto 0; background: var(--x-accent); }
+/* exhibitions */
+.exh{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,110px)}
+.exitem{border-top:1px solid var(--line);padding:28px 0;display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:baseline}
+.exitem h4{font-weight:400;font-size:clamp(30px,3vw,40px);margin:0}
+.exitem .d{font-family:var(--sans);font-size:12px;letter-spacing:.16em;color:var(--ink)}
+.exitem .p{grid-column:1/-1;color:var(--ink2);font-style:italic}
+@media(max-width:900px){.exh{grid-template-columns:1fr}}
 
-      .x-foot { display: inline-flex; align-items: center; gap: 12px; }
-      .x-foot img { width: 32px; height: 32px; border-radius: 50%; box-shadow: 0 0 0 1px var(--stroke-primary); }
-    </style>
-  </head>
-  <body>
-    <!-- Ảnh gốc của trang. Ảnh mới tải lên qua /admin nằm trong thư mục uploads/ và không cần thêm vào đây. -->
-    <div id="x-media" hidden aria-hidden="true">
-      <img data-key="logo" src="logo.png" alt="" />
-      <img data-key="hero_whisper" src="hero_whisper.jpg" alt="" />
-      <img data-key="quiet_full_front" src="quiet_full_front.jpg" alt="" />
-      <img data-key="quiet_full_angle" src="quiet_full_angle.jpg" alt="" />
-      <img data-key="quiet_wide_frond" src="quiet_wide_frond.jpg" alt="" />
-      <img data-key="quiet_detail_frond" src="quiet_detail_frond.jpg" alt="" />
-      <img data-key="quiet_moss" src="quiet_moss.jpg" alt="" />
-      <img data-key="whisper_full_front" src="whisper_full_front.jpg" alt="" />
-      <img data-key="whisper_full_gallery" src="whisper_full_gallery.jpg" alt="" />
-      <img data-key="whisper_detail_mist" src="whisper_detail_mist.jpg" alt="" />
-      <img data-key="whisper_detail_frond" src="whisper_detail_frond.jpg" alt="" />
-      <img data-key="whisper_moss" src="whisper_moss.jpg" alt="" />
-      <img data-key="cert_quiet" src="cert_quiet.png" alt="" />
-      <img data-key="cert_whisper" src="cert_whisper.png" alt="" />
-      <img data-key="seal_certificate" src="seal_certificate.jpg" alt="" />
-      <img data-key="wax_seal_hands" src="wax_seal_hands.jpg" alt="" />
-    </div>
-    <div class="page" id="top"></div>
-    <script>
-      /* Renders the whole page from SITE_CONTENT. No need to edit below. */
-      /* Nội dung trang nằm ở content/site.json, sửa tại shadowfernart.com/admin. */
-      fetch("content/site.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (SITE_CONTENT) {
-        var C = SITE_CONTENT, page = document.getElementById("top");
-        function esc(s) {
-          return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-          });
-        }
-        function map(a, f) { return (a || []).map(f).join(""); }
-        /* Image files listed in #x-media are bundled with the page; look them up by name. */
-        var media = {};
-        [].forEach.call(document.querySelectorAll("#x-media img[data-key]"), function (im) { media[im.getAttribute("data-key")] = im.getAttribute("src"); });
-        function src(file) { var k = String(file || "").replace(/\.[a-z0-9]+$/i, ""); return media[k] || file; }
-        function ext(href) { return 'href="' + esc(href) + '" target="_blank" rel="noopener"'; }
-        function fig(im, lang) {
-          var t = im[lang] || {};
-          return '<figure><img src="' + esc(src(im.file)) + '" alt="' + esc(t.alt) + '" />' + (t.caption ? "<figcaption>" + esc(t.caption) + "</figcaption>" : "") + "</figure>";
-        }
-        function grid(list, lang, extra) {
-          if (!list.length) return "";
-          return '<div class="x-grid' + (list.length === 3 ? " x-grid--3" : "") + (extra || "") + '">' + map(list, function (im) { return fig(im, lang); }) + "</div>";
-        }
-        function row(k, v) { return '<div class="row"><dt>' + esc(k) + "</dt><dd>" + esc(v) + "</dd></div>"; }
-        function head(eyebrow, title) {
-          return '<div class="head">' + (eyebrow ? '<p class="head__eyebrow">' + esc(eyebrow) + "</p>" : "") + "<h2>" + esc(title) + "</h2></div>";
-        }
+/* process */
+.proc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);margin-top:clamp(64px,8vw,110px)}
+.proc figure{margin:0}
+.proc img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.proc .n{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--accent);display:block;margin:16px 0 6px}
+.proc p{margin:0;font-size:17px;line-height:1.45}
+@media(max-width:1000px){.proc{grid-template-columns:repeat(5,72vw);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-right:calc(-1*var(--pad))}.proc figure{scroll-snap-align:start}}
+.philo{margin-top:clamp(110px,14vw,200px)}
+.philo blockquote{margin:0;font-size:clamp(40px,5.6vw,76px);line-height:1.05;font-style:italic}
 
-        /* Specifications panel: labels from C.specLabels, values as written. Open state survives the language switch. */
-        var openSpecs = {};
-        function label(key, lang) { var l = (C.specLabels || {})[key]; return l ? (l[lang] || l.en || key) : key; }
-        function specGroup(titleKey, list, lang) {
-          if (!list || !list.length) return "";
-          return '<div class="x-spec__group"><h4 class="x-spec__title">' + esc(label(titleKey, lang)) + "</h4>" +
-            '<div class="breakdown"><dl>' + map(list, function (f) {
-              return '<div class="row"><dt>' + esc(label(f.key, lang)) + '</dt><dd lang="en">' + esc(f.value) + "</dd></div>";
-            }) + "</dl></div></div>";
-        }
-        function specPanel(a, lang) {
-          var body = specGroup("groupSubject", a.livingSubject, lang) + specGroup("groupSpec", a.specification, lang);
-          if (!body) return "";
-          return '<details class="x-spec" data-spec="' + esc(a.id) + '"' + (openSpecs[a.id] ? " open" : "") + ">" +
-            '<summary class="x-spec__sum">' + esc(label("panel", lang)) + "</summary>" +
-            '<div class="x-spec__body">' + body + "</div></details>";
-        }
+/* certificate */
+.cert{display:grid;grid-template-columns:6fr 5fr;gap:clamp(32px,6vw,110px);align-items:center}
+.cert .certs{display:flex;gap:20px;margin-top:40px}
+.cert .certs img{width:150px;box-shadow:0 20px 50px #0009}
+.cert .line{font-style:italic;color:var(--ink2);margin-top:28px;font-size:19px}
+@media(max-width:900px){.cert{grid-template-columns:1fr}}
 
-        function artwork(a, i, L, lang) {
-          var t = a[lang] || {}, imgs = a.images || [];
-          var by = function (p) { return imgs.filter(function (im) { return im.place === p; }); };
-          var wide = by("wide");
-          var id = i === 0 ? ' data-nav="' + esc(L.nav.works) + '"' : "";
-          return '<section class="section" id="' + esc(a.id) + '"' + id + ">" +
-            head(a.series + " · " + a.number, a.name) +
-            '<div class="x-work">' + grid(by("top"), lang) +
-            "<div>" +
-            '<div class="prose">' + map([].concat(t.story || t.intro || []), function (p) { return "<p>" + esc(p) + "</p>"; }) + "</div>" +
-            '<div class="breakdown"><dl>' +
-            row(L.specs.title, a.name) + row(L.specs.series, a.series) + row(L.specs.number, a.number) +
-            row(L.specs.subject, a.subject) + row(L.specs.completed, t.completed) + row(L.specs.passport, a.passport) +
-            "</dl></div>" +
-            specPanel(a, lang) +
-            '<p class="x-avail">' + esc(L.artwork.statusLabel) + ": <b>" + esc(t.status) + "</b> · " + esc(t.price) + "</p>" +
-            '<div class="links"><a class="btn x-primary" ' + ext(C.links.message) + ">" + esc(L.artwork.acquire) + "</a></div>" +
-            "</div></div>" +
-            map(wide, function (im) {
-              var w = im[lang] || {};
-              return '<figure class="band"><img src="' + esc(src(im.file)) + '" alt="' + esc(w.alt) + '" />' + (w.caption ? "<figcaption>" + esc(w.caption) + "</figcaption>" : "") + "</figure>";
-            }) +
-            (a.video && a.video.file ? '<figure class="x-video x-video--loop"><div class="x-video__frame"><video src="' + esc(src(a.video.file)) + '"' + (a.video.poster ? ' poster="' + esc(src(a.video.poster)) + '"' : '') + ' autoplay muted loop playsinline preload="metadata" aria-label="' + esc(a.name) + '"></video></div>' + ((a.video[lang] || {}).caption ? "<figcaption>" + esc(a.video[lang].caption) + "</figcaption>" : "") + "</figure>" : "") +
-            (a.video && a.video.youtube ? '<figure class="x-video"><div class="x-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(a.video.youtube) + '?rel=0&playsinline=1" title="' + esc(a.name) + '" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' + ((a.video[lang] || {}).caption ? "<figcaption>" + esc(a.video[lang].caption) + "</figcaption>" : "") + "</figure>" : "") +
-            grid(by("detail"), lang, " x-detail") +
-            "</section>";
-        }
+/* contact */
+.contact{text-align:center;max-width:760px;margin:0 auto}
+.contact .h2{margin:22px 0 18px}
+.contact p{color:var(--ink2);font-size:20px}
+.btn{display:inline-block;margin-top:26px;padding:17px 34px;border:1px solid var(--ink);border-radius:99px;font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.soc{display:flex;justify-content:center;gap:28px;margin-top:56px;flex-wrap:wrap}
+.soc a{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);text-decoration:none}
+.soc a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:36px 0 48px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
-        /* SÁNG / TỐI: mặc định theo giờ Sài Gòn (sáng 06:00–18:00, tối còn lại, giống lịch đèn tác phẩm).
-           Khách bấm nút ☀/☾ thì trang nhớ lựa chọn đó. */
-        var currentLang = "vi";
-        function saigonHour() { var d = new Date(); return (d.getUTCHours() + 7) % 24; }
-        function autoTheme() { var h = saigonHour(); return h >= 6 && h < 18 ? "light" : "dark"; }
-        function themeNow() { return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"; }
-        (function initTheme() {
-          var t = null;
-          try { t = localStorage.getItem("sf-theme"); } catch (e) {}
-          document.documentElement.setAttribute("data-theme", t === "light" || t === "dark" ? t : autoTheme());
-        })();
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1.4s cubic-bezier(.2,.6,.2,1),transform 1.4s cubic-bezier(.2,.6,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.noscript{padding:40vh 20px;text-align:center}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap hd">
+  <a class="brand" href="#top" aria-label="Shadow Fern"><img src="img/mark.png" alt=""><span>SHADOW FERN</span></a>
+  <nav id="nav"><ul id="navul"></ul></nav>
+  <div style="display:flex;gap:18px;align-items:center">
+    <button class="lang" id="lang" type="button" aria-label="Language"></button>
+    <button class="burger" id="burger" type="button" aria-expanded="false">MENU</button>
+  </div>
+</div></header>
+<main id="app"><noscript><p class="noscript">Shadow Fern — Living Artwork</p></noscript></main>
+<footer><div class="wrap"><span class="lab" id="foot"></span><a class="lab" href="#top">↑</a></div></footer>
+<script>
+(function(){
+var C, lang = localStorage.getItem('sf-lang') || 'vi';
+var esc = function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var t = function(o){ if(o==null) return ''; if(typeof o==='string') return o; return o[lang]!=null?o[lang]:o.vi };
+var ps = function(arr,cls){ arr=t(arr)||[]; if(!Array.isArray(arr)) arr=[arr]; return arr.map(function(p){return '<p'+(cls?' class="'+cls+'"':'')+'>'+esc(p)+'</p>'}).join('') };
+var img = function(f,alt,cls,lazy){ var m=f.replace(/\.jpg$/,'-m.jpg'); var srcset=/^img\/.+\.jpg$/.test(f)?' srcset="'+esc(m)+' 1000w, '+esc(f)+' 2000w" sizes="(max-width:900px) 100vw, 60vw" onerror="this.onerror=null;this.removeAttribute(\'srcset\')"':''; return '<img src="'+esc(f)+'"'+srcset+' alt="'+esc(alt)+'"'+(cls?' class="'+cls+'"':'')+(lazy===false?'':' loading="lazy" decoding="async"')+'>' };
 
-        function render(lang) {
-          currentLang = lang;
-          var L = C[lang], works = C.artworks || [], first = works[0] ? works[0].id : "top";
-          var names = works.map(function (a) { return a.name; });
-          var joined = names.length > 1 ? names.slice(0, -1).join(", ") + L.ui.works + names[names.length - 1] : names.join("");
-          var certs = works.filter(function (a) { return a.certificate; }).map(function (a) {
-            var o = { file: a.certificate };
-            o[lang] = { alt: L.certificate.altPrefix + " " + a.name, caption: L.certificate.captionPrefix + " " + a.name + " · " + a.number };
-            return o;
-          });
-          var navItems = [[first, L.nav.works], ["living-artwork", L.nav.about], ["ve-shadow-fern", L.nav.studio], ["chung-nhan", L.nav.certificate], ["so-huu", L.nav.collect], ["van-chuyen", L.nav.shipping], ["ket-noi", L.nav.connect]];
+function render(){
+  document.documentElement.lang = lang;
+  document.title = C.meta.title;
+  var N=C.nav, L=C.links, s='';
+  document.getElementById('navul').innerHTML = ['collection','exhibitions','studio','certificate','contact'].map(function(k){return '<li><a href="#'+k+'">'+esc(t(N[k]))+'</a></li>'}).join('');
+  document.getElementById('lang').innerHTML = lang==='vi'?'<b>VI</b> / EN':'VI / <b>EN</b>';
+  document.getElementById('foot').textContent = t(C.footer);
 
-          document.documentElement.lang = lang;
-          document.title = L.pageTitle;
+  var H=C.hero;
+  s+='<section class="hero" id="top" style="padding:0"><div class="txt"><span class="lab">'+esc(t(H.eyebrow))+'</span><h1>'+esc(H.title)+'</h1><p class="line">'+esc(t(H.line))+'</p></div>'+
+     '<div class="ph"><picture><source media="(max-width:900px)" srcset="'+esc(H.imageMobile)+'">'+'<img src="'+esc(H.image)+'" alt="'+esc(t(H.alt))+'" fetchpriority="high"></picture></div><span class="lab scroll">↓</span></section>';
 
-          page.innerHTML =
-            '<header class="x-head">' +
-              '<a class="x-brand" href="#top" aria-label="' + esc(L.ui.home) + '"><img src="' + esc(src(C.images.logo)) + '" alt="' + esc(L.ui.logoAlt) + '" /><span class="x-mark">SHADOW FERN</span></a>' +
-              '<div class="x-right">' +
-                '<nav class="x-menu" aria-label="' + esc(L.ui.menu) + '">' + map(navItems, function (n) { return '<a href="#' + esc(n[0]) + '">' + esc(n[1]) + "</a>"; }) + "</nav>" +
-                '<button type="button" class="x-lang" data-lang="' + (lang === "vi" ? "en" : "vi") + '" aria-label="' + (lang === "vi" ? "Switch to English" : "Chuyển sang tiếng Việt") + '">' +
-                  '<span lang="vi" class="' + (lang === "vi" ? "is-on" : "") + '">VI</span>' +
-                  '<span lang="en" class="' + (lang === "en" ? "is-on" : "") + '">EN</span>' +
-                "</button>" +
-                '<button type="button" class="x-theme" data-theme-toggle aria-label="' + esc(themeNow() === "dark" ? L.ui.toLight : L.ui.toDark) + '">' + (themeNow() === "dark" ? "☀" : "☾") + "</button>" +
-              "</div>" +
-            "</header>" +
-            '<main class="main">' +
-              '<section class="hero">' +
-                '<img class="hero__img" src="' + esc(src(C.images.hero)) + '" alt="' + esc(L.hero.imageAlt) + '" />' +
-                '<div class="hero__copy"><p class="hero__eyebrow">' + esc(L.hero.eyebrow) + "</p><h1>" + esc(L.hero.title) + "</h1>" +
-                '<p class="hero__sub">' + esc(L.hero.subtitle) + "</p>" +
-                '<div class="links"><a class="btn x-primary" href="#' + esc(first) + '">' + esc(L.hero.button) + "</a></div></div>" +
-              "</section>" +
+  s+='<section><div class="wrap stmt rv"><span class="lab">01 · '+esc(t(C.opening.label))+'</span>'+ps(C.opening.text)+'</div></section><hr class="rule">';
 
-              '<section class="section" id="living-artwork" data-nav="' + esc(L.nav.about) + '">' +
-                head(L.about.eyebrow, L.about.title) +
-                '<div class="prose">' + map(L.about.paragraphs, function (p) { return "<p>" + esc(p) + "</p>"; }) + "</div>" +
-                '<div class="cards">' + map(L.about.cards, function (c) { return "<div><h3>" + esc(c.title) + "</h3><p>" + esc(c.text) + "</p></div>"; }) + "</div>" +
-              "</section>" +
+  var V=C.living;
+  s+='<section><div class="wrap two"><div class="rv"><span class="lab">02 · '+esc(t(V.label))+'</span><h2>'+esc(t(V.title))+'</h2></div><div class="prose rv">'+ps(V.text)+'</div></div></section>';
 
-              map(works, function (a, i) { return artwork(a, i, L, lang); }) +
+  var K=C.collection, LB=C.labels;
+  s+='<section id="collection" style="padding-bottom:0"><div class="wrap"><div class="colhead rv"><div><span class="lab">03 · '+esc(t(K.label))+'</span><h2 class="h2">'+esc(t(K.title))+'</h2></div><p>'+esc(t(K.intro))+'</p></div>';
+  C.artworks.forEach(function(a){
+    s+='<article class="room" id="'+esc(a.id)+'"><div class="roomtop"><div class="plate rv">'+img(a.image,t(a.alt))+'</div>'+
+       '<div class="label rv"><span class="lab no">'+esc(t(K.room))+' '+esc(a.room)+' · <b>'+esc(a.number)+'</b></span><h3>'+esc(a.name)+'</h3><p class="by">Shadow Fern, '+esc(a.year)+'</p>'+
+       '<dl><dt>'+esc(t(LB.medium))+'</dt><dd>'+esc(t(a.medium))+'</dd><dt>'+esc(t(LB.dimensions))+'</dt><dd>'+esc(a.dimensions)+'<small>'+esc(t(a.dimensionsNote))+'</small></dd><dt>'+esc(t(LB.number))+'</dt><dd>'+esc(a.number)+' · '+esc(a.series)+'</dd></dl>'+
+       '<div class="wall">'+ps(a.text)+'</div><a class="inq" href="'+esc(L.message)+'" target="_blank" rel="noopener">'+esc(t(K.inquire))+' →</a></div></div>';
+    if(a.gallery&&a.gallery.length){ s+='<div class="gal">'+a.gallery.map(function(g){return '<figure class="rv">'+img(g.file,t(g.cap))+'<figcaption>'+esc(a.name)+' · '+esc(t(g.cap))+'</figcaption></figure>'}).join('')+'</div>'; }
+    if(a.video){
+      if(a.video.youtube){ s+='<div class="film rv"><div class="frame yt"><button type="button" data-yt="'+esc(a.video.youtube)+'" style="background-image:url(https://i.ytimg.com/vi/'+esc(a.video.youtube)+'/maxresdefault.jpg)" aria-label="Play"><span></span></button></div><figcaption>'+esc(t(K.film))+' · '+esc(a.name)+'</figcaption></div>'; }
+      else if(a.video.file){ s+='<div class="film rv"><div class="frame"><video src="'+esc(a.video.file)+'" poster="'+esc(a.video.poster||'')+'" muted loop playsinline autoplay preload="none"></video></div><figcaption>'+esc(t(K.film))+' · '+esc(a.name)+'</figcaption></div>'; }
+    }
+    if(a.inSitu){ s+='<div class="insitu rv"><figcaption style="margin:0 0 4px">'+esc(t(a.inSitu.cap))+'</figcaption>'+img(a.inSitu.file,t(a.inSitu.cap))+'</div>'; }
+    s+='<details class="spec rv"><summary><span class="lab"><b>'+esc(a.name)+'</b> · '+esc(t(K.spec))+'</span></summary><div class="specgrid">'+a.spec.map(function(r){return '<div><span>'+esc(r.k)+'</span>'+esc(r.v)+'</div>'}).join('')+'</div></details>';
+    s+='</article>';
+  });
+  s+='</div></section>';
 
-              '<section class="section" id="ve-shadow-fern" data-nav="' + esc(L.nav.studio) + '">' +
-                head(L.studio.eyebrow, L.studio.title) +
-                '<div class="prose">' + map(L.studio.paragraphs, function (p) { return "<p>" + esc(p) + "</p>"; }) + "</div>" +
-                (L.studio.quote ? '<p class="x-studio-quote">“' + esc(L.studio.quote) + "”</p>" : "") +
-              "</section>" +
+  var E=C.exhibitions;
+  s+='<section id="exhibitions"><div class="wrap exh"><div class="rv"><span class="lab">04 · '+esc(t(E.label))+'</span><h2 class="h2">'+esc(t(E.upcoming))+'</h2></div><div class="rv">'+E.items.map(function(x){return '<div class="exitem"><h4>'+esc(x.name)+'</h4><span class="d">'+esc(t(x.dates))+'</span><span class="p">'+esc(t(x.place))+'</span></div>'}).join('')+'<hr class="rule"></div></div></section><hr class="rule">';
 
-              '<section class="section" id="chung-nhan" data-nav="' + esc(L.nav.certificate) + '">' +
-                head(L.certificate.eyebrow, L.certificate.title) +
-                '<div class="prose">' + map(L.certificate.paragraphs, function (p) { return "<p>" + esc(p) + "</p>"; }) +
-                '<p lang="en"><em>“' + esc(C.certificateLine) + "”</em></p></div>" +
-                grid(certs, lang, " x-doc") +
-                grid(C.images.seals || [], lang) +
-              "</section>" +
+  var S=C.studio;
+  s+='<section id="studio"><div class="wrap"><div class="two"><div class="rv"><span class="lab">05 · '+esc(t(S.label))+'</span><h2>'+esc(t(S.title))+'</h2></div><div class="prose rv">'+ps(S.text)+'</div></div>'+
+     '<div style="margin-top:clamp(80px,10vw,140px)" class="rv"><span class="lab">'+esc(t(S.processLabel))+'</span></div>'+
+     '<div class="proc">'+S.process.map(function(p,i){return '<figure class="rv">'+img(p.file,t(p.cap))+'<span class="n">0'+(i+1)+'</span><p>'+esc(t(p.cap))+'</p></figure>'}).join('')+'</div>'+
+     '<div class="two philo"><div class="rv"><span class="lab">'+esc(t(S.philosophyLabel))+'</span><blockquote style="margin-top:22px">'+esc(t(S.philosophyTitle))+'</blockquote></div><div class="prose rv">'+ps(S.philosophy)+'</div></div></div></section><hr class="rule">';
 
-              '<section class="x-quote" aria-label="' + esc(L.ui.quote) + '"><p lang="en">' + esc(C.quote) + "</p></section>" +
+  var R=C.certificate;
+  s+='<section id="certificate"><div class="wrap cert"><div class="rv">'+img(R.image,t(R.alt))+'</div><div class="rv"><span class="lab">06 · '+esc(t(R.label))+'</span><div class="prose" style="margin-top:28px">'+ps(R.text)+'</div><p class="line">“'+esc(R.line)+'”</p><div class="certs">'+C.artworks.map(function(a){return a.certificate?'<figure style="margin:0">'+img(a.certificate,'Certificate '+a.name)+'<figcaption>'+esc(a.name)+' · '+esc(a.number)+'</figcaption></figure>':''}).join('')+'</div></div></div></section><hr class="rule">';
 
-              '<section class="section" id="so-huu" data-nav="' + esc(L.nav.collect) + '">' +
-                head(L.collect.eyebrow, L.collect.title) +
-                '<div class="steps">' + map(L.collect.steps, function (s, i) {
-                  return '<article class="step"><div class="step__intro"><p class="step__num">' + (i < 9 ? "0" : "") + (i + 1) + "</p></div><div><h3>" + esc(s) + "</h3></div></article>";
-                }) + "</div>" +
-                '<p class="fineprint">' + esc(L.collect.note) + "</p>" +
-              "</section>" +
+  var T=C.contact;
+  s+='<section id="contact"><div class="wrap contact rv"><span class="lab">07 · '+esc(t(T.label))+'</span><h2 class="h2">'+esc(t(T.title))+'</h2><p>'+esc(t(T.text))+'</p><a class="btn" href="'+esc(L.message)+'" target="_blank" rel="noopener">'+esc(t(T.button))+'</a>'+
+     '<div class="soc"><span class="lab" style="width:100%">'+esc(t(T.follow))+'</span>'+['facebook','instagram','threads','youtube'].filter(function(k){return L[k]}).map(function(k){return '<a href="'+esc(L[k])+'" target="_blank" rel="noopener">'+k+'</a>'}).join('')+'</div></div></section>';
 
-              '<section class="section" id="van-chuyen" data-nav="' + esc(L.nav.shipping) + '">' +
-                head(L.shipping.eyebrow, L.shipping.title) +
-                '<div class="x-shipgrid">' + map(L.shipping.items, function (it) { return "<div><h3>" + esc(it.title) + "</h3><p>" + esc(it.text) + "</p></div>"; }) + "</div>" +
-                '<p class="fineprint">' + esc(L.shipping.note) + "</p>" +
-              "</section>" +
+  document.getElementById('app').innerHTML = s;
+  wire();
+}
 
-              '<section class="section" id="ket-noi" data-nav="' + esc(L.nav.connect) + '">' +
-                head(L.connect.eyebrow, L.connect.title) +
-                '<div class="prose"><p>' + esc(L.connect.text.replace("{works}", joined)) + "</p></div>" +
-                '<div class="links"><a class="btn x-primary" ' + ext(C.links.message) + ">" + esc(L.connect.message) + "</a></div>" +
-                '<div class="links">' +
-                  '<a class="btn" ' + ext(C.links.facebook) + ">Facebook</a>" +
-                  '<a class="btn" ' + ext(C.links.instagram) + ">Instagram</a>" +
-                  '<a class="btn" ' + ext(C.links.threads) + ">Threads</a>" +
-                  '<a class="btn" ' + ext(C.links.youtube) + ">YouTube</a>" +
-                "</div>" +
-              "</section>" +
-            "</main>" +
-            '<footer class="foot"><p class="x-foot"><img src="' + esc(src(C.images.logo)) + '" alt="" />' + esc(L.footer) + "</p></footer>";
+function wire(){
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}) : null;
+  document.querySelectorAll('.rv').forEach(function(el){ io?io.observe(el):el.classList.add('in') });
+  document.querySelectorAll('[data-yt]').forEach(function(b){ b.addEventListener('click',function(){ var f=document.createElement('iframe'); f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0'; f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true; f.title='Film'; b.replaceWith(f) }) });
+  document.querySelectorAll('#nav a').forEach(function(a){ a.addEventListener('click',function(){ document.getElementById('nav').classList.remove('open'); document.getElementById('burger').setAttribute('aria-expanded','false') }) });
+}
 
-          [].forEach.call(page.querySelectorAll(".band img"), function (im) {
-            var mark = function () { if (im.naturalHeight > im.naturalWidth) im.parentNode.classList.add("is-portrait"); };
-            if (im.complete) mark(); else im.addEventListener("load", mark);
-          });
-        }
+document.getElementById('lang').addEventListener('click',function(){ lang = lang==='vi'?'en':'vi'; localStorage.setItem('sf-lang',lang); var y=scrollY; render(); scrollTo(0,y); });
+document.getElementById('burger').addEventListener('click',function(){ var n=document.getElementById('nav'); var o=n.classList.toggle('open'); this.setAttribute('aria-expanded',o) });
+var hd=document.getElementById('hd'); var onS=function(){ hd.classList.toggle('solid', scrollY>40) }; addEventListener('scroll',onS,{passive:true}); onS();
 
-        page.addEventListener("toggle", function (e) {
-          var d = e.target;
-          if (d && d.matches && d.matches("details[data-spec]")) openSpecs[d.getAttribute("data-spec")] = d.open;
-        }, true);
-
-        page.addEventListener("click", function (e) {
-          var tb = e.target.closest("[data-theme-toggle]");
-          if (tb) {
-            var next = themeNow() === "dark" ? "light" : "dark";
-            document.documentElement.setAttribute("data-theme", next);
-            try { localStorage.setItem("sf-theme", next); } catch (err) {}
-            var y0 = window.scrollY; render(currentLang); window.scrollTo(0, y0);
-            var nt = page.querySelector(".x-theme"); if (nt) nt.focus();
-            return;
-          }
-          var b = e.target.closest("[data-lang]");
-          if (!b) return;
-          var lang = b.getAttribute("data-lang");
-          var y = window.scrollY;
-          render(lang);
-          window.scrollTo(0, y);
-          var nb = page.querySelector(".x-lang");
-          if (nb) nb.focus();
-        });
-
-        render("vi");
-        var hk = document.createElement("script"); hk.src = "hark.js"; document.body.appendChild(hk);
-      });
-    </script>
-  </body>
+fetch('content/site.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){ C=j; render(); if(location.hash){ var el=document.querySelector(location.hash); if(el) el.scrollIntoView(); } }).catch(function(){ document.getElementById('app').innerHTML='<p class="noscript">Shadow Fern — Living Artwork</p>' });
+})();
+</script>
+</body>
 </html>
