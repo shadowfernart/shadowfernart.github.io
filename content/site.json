@@ -1,479 +1,479 @@
 {
- "meta": {
-  "title": "Shadow Fern — Living Artwork",
-  "description": {
-   "vi": "Shadow Fern, studio Living Artwork tại Sài Gòn. Tác phẩm nghệ thuật sống, độc bản, trong lồng kính.",
-   "en": "Shadow Fern, a Living Artwork studio in Saigon. Living, one-of-a-kind works of art behind glass."
+  "meta": {
+    "title": "Shadow Fern — Living Artwork",
+    "description": {
+      "vi": "Shadow Fern, studio Living Artwork tại Sài Gòn. Tác phẩm nghệ thuật sống, độc bản, trong lồng kính.",
+      "en": "Shadow Fern, a Living Artwork studio in Saigon. Living, one-of-a-kind works of art behind glass."
+    },
+    "ogImage": "img/og.jpg"
   },
-  "ogImage": "img/og.jpg"
- },
- "links": {
-  "message": "https://www.facebook.com/shadowfernart",
-  "facebook": "https://www.facebook.com/shadowfernart",
-  "instagram": "https://www.instagram.com/shadowfernart",
-  "threads": "https://www.threads.net/@shadowfernart",
-  "youtube": "https://www.youtube.com/@shadowfernart"
- },
- "nav": {
+  "links": {
+    "message": "https://www.facebook.com/shadowfernart",
+    "facebook": "https://www.facebook.com/shadowfernart",
+    "instagram": "https://www.instagram.com/shadowfernart",
+    "threads": "https://www.threads.net/@shadowfernart",
+    "youtube": "https://www.youtube.com/@shadowfernart"
+  },
+  "nav": {
+    "collection": {
+      "vi": "Bộ sưu tập",
+      "en": "Collection"
+    },
+    "exhibitions": {
+      "vi": "Triển lãm",
+      "en": "Exhibitions"
+    },
+    "studio": {
+      "vi": "Studio",
+      "en": "Studio"
+    },
+    "certificate": {
+      "vi": "Chứng nhận",
+      "en": "Certificate"
+    },
+    "contact": {
+      "vi": "Liên hệ",
+      "en": "Contact"
+    }
+  },
+  "hero": {
+    "image": "img/whisper-frond.jpg",
+    "imageMobile": "img/whisper-frond-m.jpg",
+    "eyebrow": {
+      "vi": "Shadow Fern · Sài Gòn",
+      "en": "Shadow Fern · Saigon"
+    },
+    "title": "Living Artwork",
+    "line": {
+      "vi": "Tác phẩm nghệ thuật sống, tiếp tục lớn lên sau ngày hoàn thành.",
+      "en": "Living works of art that keep growing after they are finished."
+    },
+    "alt": {
+      "vi": "Lá khiên cam của WHISPER dưới ánh đèn",
+      "en": "WHISPER's orange shield fronds under the light"
+    }
+  },
+  "opening": {
+    "label": {
+      "vi": "Lời mở",
+      "en": "Opening"
+    },
+    "text": {
+      "vi": [
+        "Shadow Fern giữ lại một khoảnh khắc của thiên nhiên, và để nó tiếp tục sống.",
+        "Mỗi tác phẩm là một sinh thể duy nhất. Lá mở theo ánh sáng, rêu phủ theo hơi ẩm, dáng hình đổi thay theo năm tháng. Không có bản sao và mỗi tác phẩm là độc bản duy nhất.",
+        "Living Artwork không đứng yên. Nó thở, lớn lên, và mang dấu thời gian của chính nơi nó được đặt."
+      ],
+      "en": [
+        "Shadow Fern holds a single moment of nature, and lets it go on living.",
+        "Each piece is one living being. Fronds open toward the light, moss gathers with the damp, the form shifts with the years. No copies; each piece is one of a kind.",
+        "A Living Artwork does not stand still. It breathes, it grows, and it carries the time of the place it lives in."
+      ]
+    }
+  },
+  "living": {
+    "label": {
+      "vi": "Living Artwork là gì",
+      "en": "What is a Living Artwork"
+    },
+    "title": {
+      "vi": "Living Artwork là tác phẩm mang sự sống bên trong.",
+      "en": "A Living Artwork carries life within it."
+    },
+    "text": {
+      "vi": [
+        "Platycerium là Living Subject, phần sống của tác phẩm. Quanh nó, ánh sáng, làn gió, hơi ẩm và nước được dựng sẵn như một khí hậu riêng, để tác phẩm tự vận hành.",
+        "Không có hình dáng cuối cùng. Mỗi chiếc lá mới là một nét vẽ tác phẩm tự thêm vào, theo nhịp của thời gian."
+      ],
+      "en": [
+        "Platycerium is its Living Subject, the living heart of the work. Around it, light, air, humidity and water are built in as a climate of its own, so the work sustains itself.",
+        "There is no final form. Each new frond is a stroke the work adds on its own, at the pace of time."
+      ]
+    }
+  },
   "collection": {
-   "vi": "Bộ sưu tập",
-   "en": "Collection"
+    "label": {
+      "vi": "Bộ sưu tập",
+      "en": "Collection"
+    },
+    "title": {
+      "vi": "Wood Series",
+      "en": "Wood Series"
+    },
+    "intro": {
+      "vi": "Hai tác phẩm đầu tiên của Shadow Fern. Mỗi tác phẩm là độc bản, có tên, số hiệu và chứng nhận riêng.",
+      "en": "The first two works by Shadow Fern. Each is one of a kind, with its own name, number and certificate."
+    },
+    "room": {
+      "vi": "Phòng",
+      "en": "Room"
+    },
+    "spec": {
+      "vi": "Thông số",
+      "en": "Specification"
+    },
+    "inquire": {
+      "vi": "Liên hệ về tác phẩm",
+      "en": "Enquire about this work"
+    },
+    "film": {
+      "vi": "Phim",
+      "en": "Film"
+    }
   },
+  "labels": {
+    "artist": {
+      "vi": "Nghệ sĩ",
+      "en": "Artist"
+    },
+    "year": {
+      "vi": "Năm",
+      "en": "Year"
+    },
+    "medium": {
+      "vi": "Chất liệu",
+      "en": "Medium"
+    },
+    "dimensions": {
+      "vi": "Kích thước",
+      "en": "Dimensions"
+    },
+    "number": {
+      "vi": "Số hiệu",
+      "en": "Number"
+    }
+  },
+  "artworks": [
+    {
+      "id": "whisper",
+      "room": "I",
+      "name": "WHISPER",
+      "number": "SF-WS-002",
+      "series": "Wood Series",
+      "year": "2026",
+      "dimensions": "500 × 500 × 2000 mm",
+      "dimensionsNote": {
+        "vi": "Lồng kính 1400 mm, topper 200 mm, chân đế 400 mm",
+        "en": "Glass case 1400 mm, topper 200 mm, stand 400 mm"
+      },
+      "medium": {
+        "vi": "Living Artwork. Platycerium willinckii ‘Sailor Mars’, vỏ bần tự nhiên, đá đen, đá núi lửa, đất nền, rêu sống, kính siêu trong, gỗ.",
+        "en": "Living Artwork. Platycerium willinckii ‘Sailor Mars’, natural cork bark, black rock, lava rock, aqua soil, live moss, ultra clear glass, wood."
+      },
+      "image": "img/whisper-whole.jpg",
+      "alt": {
+        "vi": "WHISPER, toàn thể tác phẩm trên nền tối",
+        "en": "WHISPER, the complete work against a dark ground"
+      },
+      "text": {
+        "vi": [
+          "Vẻ đẹp của WHISPER không lộ ra ngay từ đầu.",
+          "Tác phẩm hé mở dần, qua hình dáng của từng chiếc lá và qua thời gian.",
+          "Mỗi lần quay lại, người xem sẽ thấy một điều đã khác: một chiếc lá vừa mở, một sắc cam đậm hơn dưới ánh đèn."
+        ],
+        "en": [
+          "The beauty of WHISPER does not show itself at once.",
+          "It unfolds slowly, through the form of each frond and through time.",
+          "Return to it, and something will have changed: a frond newly opened, a deeper orange under the light."
+        ]
+      },
+      "spec": [
+        {
+          "k": "Living Subject",
+          "v": "Platycerium willinckii ‘Sailor Mars’"
+        },
+        {
+          "k": "Propagation",
+          "v": "Pup"
+        },
+        {
+          "k": "Mounted",
+          "v": "September 2026"
+        },
+        {
+          "k": "Completed",
+          "v": "13 September 2026"
+        },
+        {
+          "k": "Glass case",
+          "v": "500 × 500 × 1400 mm, ultra clear, 8 mm"
+        },
+        {
+          "k": "Wooden topper",
+          "v": "500 × 500 × 200 mm"
+        },
+        {
+          "k": "Display stand",
+          "v": "500 × 500 × 400 mm"
+        },
+        {
+          "k": "Background",
+          "v": "Natural cork bark"
+        },
+        {
+          "k": "Ground",
+          "v": "Black rock, lava rock, aqua soil, live moss"
+        },
+        {
+          "k": "Lighting",
+          "v": "6500K PAR38 full spectrum, 30 W"
+        },
+        {
+          "k": "Photoperiod",
+          "v": "14 hours a day"
+        },
+        {
+          "k": "At the growth point",
+          "v": "15,000–18,000 lux"
+        },
+        {
+          "k": "Weight",
+          "v": "Approx. 110 kg"
+        }
+      ],
+      "gallery": [
+        {
+          "file": "img/whisper-mist.jpg",
+          "wide": false,
+          "cap": {
+            "vi": "Hơi ẩm quanh lá",
+            "en": "Damp air around the fronds"
+          }
+        },
+        {
+          "file": "img/whisper-stone.jpg",
+          "wide": false,
+          "cap": {
+            "vi": "Đá và rêu sống",
+            "en": "Stone and live moss"
+          }
+        }
+      ],
+      "video": {
+        "youtube": "uzeDiaU4lSk"
+      },
+      "certificate": "img/cert-whisper.jpg"
+    },
+    {
+      "id": "quiet",
+      "room": "II",
+      "name": "QUIET",
+      "number": "SF-WS-001",
+      "series": "Wood Series",
+      "year": "2026",
+      "dimensions": "600 × 600 × 1250 mm",
+      "dimensionsNote": {
+        "vi": "Lồng kính 800 mm, topper 150 mm, chân gỗ 300 mm",
+        "en": "Glass case 800 mm, topper 150 mm, wooden stand 300 mm"
+      },
+      "medium": {
+        "vi": "Living Artwork. Platycerium willinckii ‘Nano’, vỏ bần tự nhiên, đất nền, rêu sống, kính trong, gỗ.",
+        "en": "Living Artwork. Platycerium willinckii ‘Nano’, natural cork bark, aqua soil, live moss, clear glass, wood."
+      },
+      "image": "img/quiet-whole.jpg",
+      "alt": {
+        "vi": "QUIET, toàn thể tác phẩm trên nền tối",
+        "en": "QUIET, the complete work against a dark ground"
+      },
+      "text": {
+        "vi": [
+          "QUIET là khoảnh khắc chuyển mình vô hình giữa nghỉ ngơi và sinh trưởng.",
+          "Tác phẩm nhắc rằng thiên nhiên không chạy đua với thời gian, nhưng tạo ra vẻ đẹp mà chính thời gian không thể thay thế."
+        ],
+        "en": [
+          "QUIET represents the invisible transition between rest and growth.",
+          "It reminds us that nature does not compete with time, yet creates beauty that time itself cannot replace."
+        ]
+      },
+      "spec": [
+        {
+          "k": "Living Subject",
+          "v": "Platycerium willinckii ‘Nano’"
+        },
+        {
+          "k": "Propagation",
+          "v": "Spore"
+        },
+        {
+          "k": "Mounted",
+          "v": "July 2025"
+        },
+        {
+          "k": "Completed",
+          "v": "23 July 2026"
+        },
+        {
+          "k": "Glass case",
+          "v": "600 × 600 × 800 mm, clear, 8 mm"
+        },
+        {
+          "k": "Wooden topper",
+          "v": "600 × 600 × 150 mm"
+        },
+        {
+          "k": "Display stand",
+          "v": "260 × 280 × 300 mm, wood"
+        },
+        {
+          "k": "Background",
+          "v": "Natural cork bark"
+        },
+        {
+          "k": "Ground",
+          "v": "Aqua soil, live moss"
+        },
+        {
+          "k": "Lighting",
+          "v": "6500K COB LED, 12 W"
+        },
+        {
+          "k": "Photoperiod",
+          "v": "12–14 hours a day"
+        },
+        {
+          "k": "Weight",
+          "v": "Approx. 100 kg"
+        }
+      ],
+      "gallery": [
+        {
+          "file": "img/quiet-wall.jpg",
+          "wide": false,
+          "cap": {
+            "vi": "Cây trên vách vỏ bần, rêu dưới chân",
+            "en": "The plant on its cork wall, moss below"
+          }
+        },
+        {
+          "file": "img/quiet-moss.jpg",
+          "cap": {
+            "vi": "Rêu và gỗ",
+            "en": "Moss and wood"
+          }
+        }
+      ],
+      "video": {
+        "file": "quiet_loop.mp4",
+        "poster": "quiet_loop_poster.jpg"
+      },
+      "certificate": "img/cert-quiet.jpg"
+    }
+  ],
   "exhibitions": {
-   "vi": "Triển lãm",
-   "en": "Exhibitions"
+    "label": {
+      "vi": "Triển lãm",
+      "en": "Exhibitions"
+    },
+    "upcoming": {
+      "vi": "Sắp diễn ra",
+      "en": "Upcoming"
+    },
+    "items": [
+      {
+        "name": "Mê Lá 2027",
+        "dates": {
+          "vi": "19 – 21.03.2027",
+          "en": "19 – 21 March 2027"
+        },
+        "place": {
+          "vi": "Nhà thi đấu Hồ Xuân Hương, Quận 3, TP. Hồ Chí Minh",
+          "en": "Ho Xuan Huong Arena, District 3, Ho Chi Minh City"
+        }
+      }
+    ]
   },
   "studio": {
-   "vi": "Studio",
-   "en": "Studio"
+    "label": {
+      "vi": "Studio",
+      "en": "Studio"
+    },
+    "title": {
+      "vi": "Khởi đầu",
+      "en": "Origin"
+    },
+    "text": {
+      "vi": [
+        "Ban đầu là một khung kính, và một ý định: giữ lại vẻ đẹp của Platycerium như một khung hình giữ lại khoảnh khắc.",
+        "Rồi một câu hỏi thay đổi tất cả. Làm sao để sự sống bên trong không chỉ đẹp, mà còn khỏe, và lớn lên ổn định theo năm tháng.",
+        "Chín mươi ngày quan sát. Thử, điều chỉnh, sai, rồi sửa. Ánh sáng, hơi ẩm và làn gió được cân lại từng chút, cho đến khi cây trong khung kính khỏe và lớn lên đều đặn.",
+        "Từ đó, Living Artwork bắt đầu."
+      ],
+      "en": [
+        "It began with a glass case and an intention: to hold the beauty of Platycerium the way a frame holds a moment.",
+        "Then one question changed everything. How could the life inside be not only beautiful, but healthy, growing steadily through the years.",
+        "Ninety days of observation. Testing, adjusting, failing, correcting. Light, humidity and air were tuned little by little, until the plant inside the glass was healthy and growing steadily.",
+        "From there, Living Artwork began."
+      ]
+    },
+    "philosophyLabel": {
+      "vi": "Triết lý",
+      "en": "Philosophy"
+    },
+    "philosophyTitle": {
+      "vi": "Thời gian là đồng tác giả.",
+      "en": "Time is a co-author."
+    },
+    "philosophy": {
+      "vi": [
+        "Shadow Fern không tạo ra một hình dáng cuối cùng. Shadow Fern dựng nên những điều kiện để sự sống tự tìm lấy hình dáng của nó.",
+        "Vẻ đẹp chỉ trọn vẹn khi bền bỉ. Mỗi tác phẩm được quan sát, thử và điều chỉnh cho đến khi sự sống bên trong khỏe và bền qua năm tháng.",
+        "Shadow Fern đặt điểm khởi đầu. Phần còn lại thuộc về thời gian, và người cùng sống với tác phẩm."
+      ],
+      "en": [
+        "Shadow Fern does not make a final form. It builds the conditions in which life finds its own.",
+        "Beauty is complete only when it endures. Each work is observed, tested and adjusted until the life inside is healthy and lasting through the years.",
+        "Shadow Fern sets the beginning. The rest belongs to time, and to those who live alongside the work."
+      ]
+    }
   },
   "certificate": {
-   "vi": "Chứng nhận",
-   "en": "Certificate"
+    "label": {
+      "vi": "Chứng nhận",
+      "en": "Certificate"
+    },
+    "image": "img/seal-envelope.jpg",
+    "alt": {
+      "vi": "Phong bì đen niêm sáp và con dấu Shadow Fern",
+      "en": "Black envelope with wax seal and the Shadow Fern stamp"
+    },
+    "text": {
+      "vi": [
+        "Khi rời studio, tác phẩm mang theo một phong bì đen niêm sáp.",
+        "Bên trong là chứng nhận ghi lại danh tính của tác phẩm, cùng một lá thư từ Shadow Fern.",
+        "Từ đây, câu chuyện được trao lại cho người gìn giữ."
+      ],
+      "en": [
+        "When it leaves the studio, the work carries a black envelope sealed with wax.",
+        "Inside are the certificate that records its identity, and a letter from Shadow Fern.",
+        "From here, the story passes to the one who keeps it."
+      ]
+    },
+    "line": "The certificate records the identity of the Living Artwork. Time will continue its story."
   },
   "contact": {
-   "vi": "Liên hệ",
-   "en": "Contact"
-  }
- },
- "hero": {
-  "image": "img/whisper-frond.jpg",
-  "imageMobile": "img/whisper-frond-m.jpg",
-  "eyebrow": {
-   "vi": "Shadow Fern · Sài Gòn",
-   "en": "Shadow Fern · Saigon"
-  },
-  "title": "Living Artwork",
-  "line": {
-   "vi": "Tác phẩm nghệ thuật sống, tiếp tục lớn lên sau ngày hoàn thành.",
-   "en": "Living works of art that keep growing after they are finished."
-  },
-  "alt": {
-   "vi": "Lá khiên cam của WHISPER dưới ánh đèn",
-   "en": "WHISPER's orange shield fronds under the light"
-  }
- },
- "opening": {
-  "label": {
-   "vi": "Lời mở",
-   "en": "Opening"
-  },
-  "text": {
-   "vi": [
-    "Shadow Fern giữ lại một khoảnh khắc của thiên nhiên, và để nó tiếp tục sống.",
-    "Mỗi tác phẩm là một sinh thể duy nhất. Lá mở theo ánh sáng, rêu phủ theo hơi ẩm, dáng hình đổi thay theo năm tháng. Không có bản sao và mỗi tác phẩm là độc bản duy nhất.",
-    "Living Artwork không đứng yên. Nó thở, lớn lên, và mang dấu thời gian của chính nơi nó được đặt."
-   ],
-   "en": [
-    "Shadow Fern holds a single moment of nature, and lets it go on living.",
-    "Each piece is one living being. Fronds open toward the light, moss gathers with the damp, the form shifts with the years. No copies; each piece is one of a kind.",
-    "A Living Artwork does not stand still. It breathes, it grows, and it carries the time of the place it lives in."
-   ]
-  }
- },
- "living": {
-  "label": {
-   "vi": "Living Artwork là gì",
-   "en": "What is a Living Artwork"
-  },
-  "title": {
-   "vi": "Tác phẩm mang sự sống bên trong.",
-   "en": "A work that carries life within it."
-  },
-  "text": {
-   "vi": [
-    "Platycerium là Living Subject, phần sống của tác phẩm. Quanh nó là vỏ bần, đá, rêu và ánh sáng, dựng thành một khung cảnh riêng sau lớp kính.",
-    "Không có hình dáng cuối cùng. Mỗi chiếc lá mới là một nét vẽ tác phẩm tự thêm vào, theo nhịp của thời gian."
-   ],
-   "en": [
-    "Platycerium is its Living Subject, the living heart of the work. Around it, cork bark, stone, moss and light form a world of its own behind glass.",
-    "There is no final form. Each new frond is a stroke the work adds on its own, at the pace of time."
-   ]
-  }
- },
- "collection": {
-  "label": {
-   "vi": "Bộ sưu tập",
-   "en": "Collection"
-  },
-  "title": {
-   "vi": "Wood Series",
-   "en": "Wood Series"
-  },
-  "intro": {
-   "vi": "Hai tác phẩm đầu tiên của Shadow Fern. Mỗi tác phẩm là độc bản, có tên, số hiệu và chứng nhận riêng.",
-   "en": "The first two works by Shadow Fern. Each is one of a kind, with its own name, number and certificate."
-  },
-  "room": {
-   "vi": "Phòng",
-   "en": "Room"
-  },
-  "spec": {
-   "vi": "Thông số",
-   "en": "Specification"
-  },
-  "inquire": {
-   "vi": "Liên hệ về tác phẩm",
-   "en": "Enquire about this work"
-  },
-  "film": {
-   "vi": "Phim",
-   "en": "Film"
-  }
- },
- "labels": {
-  "artist": {
-   "vi": "Nghệ sĩ",
-   "en": "Artist"
-  },
-  "year": {
-   "vi": "Năm",
-   "en": "Year"
-  },
-  "medium": {
-   "vi": "Chất liệu",
-   "en": "Medium"
-  },
-  "dimensions": {
-   "vi": "Kích thước",
-   "en": "Dimensions"
-  },
-  "number": {
-   "vi": "Số hiệu",
-   "en": "Number"
-  }
- },
- "artworks": [
-  {
-   "id": "whisper",
-   "room": "I",
-   "name": "WHISPER",
-   "number": "SF-WS-002",
-   "series": "Wood Series",
-   "year": "2026",
-   "dimensions": "500 × 500 × 2000 mm",
-   "dimensionsNote": {
-    "vi": "Lồng kính 1400 mm, topper 200 mm, chân đế 400 mm",
-    "en": "Glass case 1400 mm, topper 200 mm, stand 400 mm"
-   },
-   "medium": {
-    "vi": "Living Artwork. Platycerium willinckii ‘Sailor Mars’, vỏ bần tự nhiên, đá đen, đá núi lửa, đất nền, rêu sống, kính siêu trong, gỗ.",
-    "en": "Living Artwork. Platycerium willinckii ‘Sailor Mars’, natural cork bark, black rock, lava rock, aqua soil, live moss, ultra clear glass, wood."
-   },
-   "image": "img/whisper-whole.jpg",
-   "alt": {
-    "vi": "WHISPER, toàn thể tác phẩm trên nền tối",
-    "en": "WHISPER, the complete work against a dark ground"
-   },
-   "text": {
-    "vi": [
-     "Vẻ đẹp của WHISPER không lộ ra ngay từ đầu.",
-     "Tác phẩm hé mở dần, qua hình dáng của từng chiếc lá và qua thời gian.",
-     "Mỗi lần quay lại, người xem sẽ thấy một điều đã khác: một chiếc lá vừa mở, một sắc cam đậm hơn dưới ánh đèn."
-    ],
-    "en": [
-     "The beauty of WHISPER does not show itself at once.",
-     "It unfolds slowly, through the form of each frond and through time.",
-     "Return to it, and something will have changed: a frond newly opened, a deeper orange under the light."
-    ]
-   },
-   "spec": [
-    {
-     "k": "Living Subject",
-     "v": "Platycerium willinckii ‘Sailor Mars’"
+    "label": {
+      "vi": "Liên hệ",
+      "en": "Contact"
     },
-    {
-     "k": "Propagation",
-     "v": "Pup"
+    "title": {
+      "vi": "Mọi trao đổi về tác phẩm, triển lãm và hợp tác.",
+      "en": "For enquiries about the works, exhibitions and collaborations."
     },
-    {
-     "k": "Mounted",
-     "v": "September 2026"
+    "text": {
+      "vi": "Xin nhắn trực tiếp cho studio. Shadow Fern sẽ phản hồi riêng.",
+      "en": "Please write to the studio directly. Shadow Fern will reply in person."
     },
-    {
-     "k": "Completed",
-     "v": "13 September 2026"
+    "button": {
+      "vi": "Nhắn Shadow Fern",
+      "en": "Write to Shadow Fern"
     },
-    {
-     "k": "Glass case",
-     "v": "500 × 500 × 1400 mm, ultra clear, 8 mm"
-    },
-    {
-     "k": "Wooden topper",
-     "v": "500 × 500 × 200 mm"
-    },
-    {
-     "k": "Display stand",
-     "v": "500 × 500 × 400 mm"
-    },
-    {
-     "k": "Background",
-     "v": "Natural cork bark"
-    },
-    {
-     "k": "Ground",
-     "v": "Black rock, lava rock, aqua soil, live moss"
-    },
-    {
-     "k": "Lighting",
-     "v": "6500K PAR38 full spectrum, 30 W"
-    },
-    {
-     "k": "Photoperiod",
-     "v": "14 hours a day"
-    },
-    {
-     "k": "At the growth point",
-     "v": "15,000–18,000 lux"
-    },
-    {
-     "k": "Weight",
-     "v": "Approx. 110 kg"
+    "follow": {
+      "vi": "Theo dõi tác phẩm lớn lên",
+      "en": "Follow the works as they grow"
     }
-   ],
-   "gallery": [
-    {
-     "file": "img/whisper-mist.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Hơi ẩm quanh lá",
-      "en": "Damp air around the fronds"
-     }
-    },
-    {
-     "file": "img/whisper-stone.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Đá và rêu sống",
-      "en": "Stone and live moss"
-     }
-    }
-   ],
-   "video": {
-    "youtube": "uzeDiaU4lSk"
-   },
-   "certificate": "img/cert-whisper.jpg"
   },
-  {
-   "id": "quiet",
-   "room": "II",
-   "name": "QUIET",
-   "number": "SF-WS-001",
-   "series": "Wood Series",
-   "year": "2026",
-   "dimensions": "600 × 600 × 1250 mm",
-   "dimensionsNote": {
-    "vi": "Lồng kính 800 mm, topper 150 mm, chân gỗ 300 mm",
-    "en": "Glass case 800 mm, topper 150 mm, wooden stand 300 mm"
-   },
-   "medium": {
-    "vi": "Living Artwork. Platycerium willinckii ‘Nano’, vỏ bần tự nhiên, đất nền, rêu sống, kính trong, gỗ.",
-    "en": "Living Artwork. Platycerium willinckii ‘Nano’, natural cork bark, aqua soil, live moss, clear glass, wood."
-   },
-   "image": "img/quiet-whole.jpg",
-   "alt": {
-    "vi": "QUIET, toàn thể tác phẩm trên nền tối",
-    "en": "QUIET, the complete work against a dark ground"
-   },
-   "text": {
-    "vi": [
-     "QUIET là khoảnh khắc chuyển mình vô hình giữa nghỉ ngơi và sinh trưởng.",
-     "Tác phẩm nhắc rằng thiên nhiên không chạy đua với thời gian, nhưng tạo ra vẻ đẹp mà chính thời gian không thể thay thế."
-    ],
-    "en": [
-     "QUIET represents the invisible transition between rest and growth.",
-     "It reminds us that nature does not compete with time, yet creates beauty that time itself cannot replace."
-    ]
-   },
-   "spec": [
-    {
-     "k": "Living Subject",
-     "v": "Platycerium willinckii ‘Nano’"
-    },
-    {
-     "k": "Propagation",
-     "v": "Spore"
-    },
-    {
-     "k": "Mounted",
-     "v": "July 2025"
-    },
-    {
-     "k": "Completed",
-     "v": "23 July 2026"
-    },
-    {
-     "k": "Glass case",
-     "v": "600 × 600 × 800 mm, clear, 8 mm"
-    },
-    {
-     "k": "Wooden topper",
-     "v": "600 × 600 × 150 mm"
-    },
-    {
-     "k": "Display stand",
-     "v": "260 × 280 × 300 mm, wood"
-    },
-    {
-     "k": "Background",
-     "v": "Natural cork bark"
-    },
-    {
-     "k": "Ground",
-     "v": "Aqua soil, live moss"
-    },
-    {
-     "k": "Lighting",
-     "v": "6500K COB LED, 12 W"
-    },
-    {
-     "k": "Photoperiod",
-     "v": "12–14 hours a day"
-    },
-    {
-     "k": "Weight",
-     "v": "Approx. 100 kg"
-    }
-   ],
-   "gallery": [
-    {
-     "file": "img/quiet-wall.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Cây trên vách vỏ bần, rêu dưới chân",
-      "en": "The plant on its cork wall, moss below"
-     }
-    },
-    {
-     "file": "img/quiet-moss.jpg",
-     "cap": {
-      "vi": "Rêu và gỗ",
-      "en": "Moss and wood"
-     }
-    }
-   ],
-   "video": {
-    "file": "quiet_loop.mp4",
-    "poster": "quiet_loop_poster.jpg"
-   },
-   "certificate": "img/cert-quiet.jpg"
+  "footer": {
+    "vi": "© 2026 Shadow Fern · Living Artwork · Sài Gòn",
+    "en": "© 2026 Shadow Fern · Living Artwork · Saigon"
   }
- ],
- "exhibitions": {
-  "label": {
-   "vi": "Triển lãm",
-   "en": "Exhibitions"
-  },
-  "upcoming": {
-   "vi": "Sắp diễn ra",
-   "en": "Upcoming"
-  },
-  "items": [
-   {
-    "name": "Mê Lá 2027",
-    "dates": {
-     "vi": "19 – 21.03.2027",
-     "en": "19 – 21 March 2027"
-    },
-    "place": {
-     "vi": "Nhà thi đấu Hồ Xuân Hương, Quận 3, TP. Hồ Chí Minh",
-     "en": "Ho Xuan Huong Arena, District 3, Ho Chi Minh City"
-    }
-   }
-  ]
- },
- "studio": {
-  "label": {
-   "vi": "Studio",
-   "en": "Studio"
-  },
-  "title": {
-   "vi": "Khởi đầu",
-   "en": "Origin"
-  },
-  "text": {
-   "vi": [
-    "Ban đầu là một khung kính, và một ý định: giữ lại vẻ đẹp của Platycerium như một khung hình giữ lại khoảnh khắc.",
-    "Rồi một câu hỏi thay đổi tất cả. Làm sao để sự sống bên trong không chỉ đẹp, mà còn khỏe, và lớn lên ổn định theo năm tháng.",
-    "Chín mươi ngày quan sát. Thử, điều chỉnh, sai, rồi sửa. Ánh sáng, hơi ẩm và làn gió được cân lại từng chút, cho đến khi cây trong khung kính khỏe và lớn lên đều đặn.",
-    "Từ đó, Living Artwork bắt đầu."
-   ],
-   "en": [
-    "It began with a glass case and an intention: to hold the beauty of Platycerium the way a frame holds a moment.",
-    "Then one question changed everything. How could the life inside be not only beautiful, but healthy, growing steadily through the years.",
-    "Ninety days of observation. Testing, adjusting, failing, correcting. Light, humidity and air were tuned little by little, until the plant inside the glass was healthy and growing steadily.",
-    "From there, Living Artwork began."
-   ]
-  },
-  "philosophyLabel": {
-   "vi": "Triết lý",
-   "en": "Philosophy"
-  },
-  "philosophyTitle": {
-   "vi": "Thời gian là đồng tác giả.",
-   "en": "Time is a co-author."
-  },
-  "philosophy": {
-   "vi": [
-    "Shadow Fern không tạo ra một hình dáng cuối cùng. Shadow Fern dựng nên những điều kiện để sự sống tự tìm lấy hình dáng của nó.",
-    "Vẻ đẹp chỉ trọn vẹn khi bền bỉ. Mỗi tác phẩm được quan sát, thử và điều chỉnh cho đến khi sự sống bên trong khỏe và bền qua năm tháng.",
-    "Shadow Fern đặt điểm khởi đầu. Phần còn lại thuộc về thời gian, và người cùng sống với tác phẩm."
-   ],
-   "en": [
-    "Shadow Fern does not make a final form. It builds the conditions in which life finds its own.",
-    "Beauty is complete only when it endures. Each work is observed, tested and adjusted until the life inside is healthy and lasting through the years.",
-    "Shadow Fern sets the beginning. The rest belongs to time, and to those who live alongside the work."
-   ]
-  }
- },
- "certificate": {
-  "label": {
-   "vi": "Chứng nhận",
-   "en": "Certificate"
-  },
-  "image": "img/seal-envelope.jpg",
-  "alt": {
-   "vi": "Phong bì đen niêm sáp và con dấu Shadow Fern",
-   "en": "Black envelope with wax seal and the Shadow Fern stamp"
-  },
-  "text": {
-   "vi": [
-    "Khi rời studio, tác phẩm mang theo một phong bì đen niêm sáp.",
-    "Bên trong là chứng nhận ghi lại danh tính của tác phẩm, cùng một lá thư từ Shadow Fern.",
-    "Từ đây, câu chuyện được trao lại cho người gìn giữ."
-   ],
-   "en": [
-    "When it leaves the studio, the work carries a black envelope sealed with wax.",
-    "Inside are the certificate that records its identity, and a letter from Shadow Fern.",
-    "From here, the story passes to the one who keeps it."
-   ]
-  },
-  "line": "The certificate records the identity of the Living Artwork. Time will continue its story."
- },
- "contact": {
-  "label": {
-   "vi": "Liên hệ",
-   "en": "Contact"
-  },
-  "title": {
-   "vi": "Mọi trao đổi về tác phẩm, triển lãm và hợp tác.",
-   "en": "For enquiries about the works, exhibitions and collaborations."
-  },
-  "text": {
-   "vi": "Xin nhắn trực tiếp cho studio. Shadow Fern sẽ phản hồi riêng.",
-   "en": "Please write to the studio directly. Shadow Fern will reply in person."
-  },
-  "button": {
-   "vi": "Nhắn Shadow Fern",
-   "en": "Write to Shadow Fern"
-  },
-  "follow": {
-   "vi": "Theo dõi tác phẩm lớn lên",
-   "en": "Follow the works as they grow"
-  }
- },
- "footer": {
-  "vi": "© 2026 Shadow Fern · Living Artwork · Sài Gòn",
-  "en": "© 2026 Shadow Fern · Living Artwork · Saigon"
- }
 }
