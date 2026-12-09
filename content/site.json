@@ -112,6 +112,10 @@
       "vi": "Thông số",
       "en": "Specification"
     },
+    "passport": {
+      "vi": "Digital Passport",
+      "en": "Digital Passport"
+    },
     "inquire": {
       "vi": "Liên hệ về tác phẩm",
       "en": "Enquire about this work"
@@ -252,7 +256,8 @@
       "video": {
         "youtube": "uzeDiaU4lSk"
       },
-      "certificate": "img/cert-whisper.jpg"
+      "certificate": "img/cert-whisper.jpg",
+      "passport": "/whisper/"
     },
     {
       "id": "quiet",
@@ -356,7 +361,8 @@
         "file": "quiet_loop.mp4",
         "poster": "quiet_loop_poster.jpg"
       },
-      "certificate": "img/cert-quiet.jpg"
+      "certificate": "img/cert-quiet.jpg",
+      "passport": "/quiet/"
     }
   ],
   "exhibitions": {

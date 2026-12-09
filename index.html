@@ -111,6 +111,7 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 .label .wall p{margin:0 0 .9em;font-size:20px}
 .inq{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:6px}
 .inq:hover{color:var(--accent)}
+.inq.pp{margin-right:34px}
 @media(max-width:900px){.roomtop{grid-template-columns:1fr}.label{position:static}.plate img{max-height:none;width:100%}}
 
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,32px);row-gap:clamp(36px,4vw,64px);margin-top:clamp(64px,8vw,120px)}
@@ -243,7 +244,7 @@ function render(){
     s+='<article class="room" id="'+esc(a.id)+'"><div class="roomtop"><div class="plate rv">'+img(a.image,t(a.alt))+'</div>'+
        '<div class="label rv"><span class="lab no">'+esc(t(K.room))+' '+esc(a.room)+' · <b>'+esc(a.number)+'</b></span><h3>'+esc(a.name)+'</h3><p class="by">Shadow Fern, '+esc(a.year)+'</p>'+
        '<dl><dt>'+esc(t(LB.medium))+'</dt><dd>'+esc(t(a.medium))+'</dd><dt>'+esc(t(LB.dimensions))+'</dt><dd>'+esc(a.dimensions)+'<small>'+esc(t(a.dimensionsNote))+'</small></dd><dt>'+esc(t(LB.number))+'</dt><dd>'+esc(a.number)+' · '+esc(a.series)+'</dd></dl>'+
-       '<div class="wall">'+ps(a.text)+'</div><a class="inq" href="'+esc(L.message)+'" target="_blank" rel="noopener">'+esc(t(K.inquire))+' →</a></div></div>';
+       '<div class="wall">'+ps(a.text)+'</div>'+(a.passport?'<a class="inq pp" href="'+esc(a.passport)+'">'+esc(t(K.passport||{vi:'Digital Passport',en:'Digital Passport'}))+' →</a>':'')+'<a class="inq" href="'+esc(L.message)+'" target="_blank" rel="noopener">'+esc(t(K.inquire))+' →</a></div></div>';
     if(a.gallery&&a.gallery.length){ s+='<div class="gal n'+a.gallery.length+'">'+a.gallery.map(function(g){return '<figure class="rv">'+img(g.file,t(g.cap))+'<figcaption>'+esc(a.name)+' · '+esc(t(g.cap))+'</figcaption></figure>'}).join('')+'</div>'; }
     if(a.video){
       if(a.video.youtube){ s+='<div class="film rv"><div class="frame yt"><button type="button" data-yt="'+esc(a.video.youtube)+'" style="background-image:url(https://i.ytimg.com/vi/'+esc(a.video.youtube)+'/maxresdefault.jpg)" aria-label="Play"><span></span></button></div><figcaption>'+esc(t(K.film))+' · '+esc(a.name)+'</figcaption></div>'; }

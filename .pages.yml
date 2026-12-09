@@ -263,6 +263,16 @@ content:
       - name: en
         label: English
         type: string
+    - name: passport
+      label: Chữ nút Digital Passport
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: English
+        type: string
     - name: inquire
       label: Chữ link liên hệ
       type: object
@@ -297,6 +307,9 @@ content:
       - name: en
         label: English
         type: string
+    - name: passport
+      label: Link Digital Passport (vd /whisper/)
+      type: string
     - name: year
       label: Năm
       type: object
