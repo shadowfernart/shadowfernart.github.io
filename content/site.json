@@ -268,13 +268,6 @@
    "video": {
     "youtube": "uzeDiaU4lSk"
    },
-   "inSitu": {
-    "file": "img/whisper-room.jpg",
-    "cap": {
-     "vi": "WHISPER trong một không gian sống",
-     "en": "WHISPER in a living space"
-    }
-   },
    "certificate": "img/cert-whisper.jpg"
   },
   {
@@ -441,47 +434,6 @@
     "From there, Living Artwork began."
    ]
   },
-  "processLabel": {
-   "vi": "Quy trình",
-   "en": "Process"
-  },
-  "process": [
-   {
-    "file": "img/process-cork.jpg",
-    "cap": {
-     "vi": "Vỏ bần được chải sạch bụi và mảnh vụn theo từng thớ.",
-     "en": "The cork bark is brushed clean of dust and debris along its grain."
-    }
-   },
-   {
-    "file": "img/process-mount.jpg",
-    "cap": {
-     "vi": "Cây được gắn cố định lên vỏ bần bằng tay.",
-     "en": "The plant is fixed onto the cork by hand."
-    }
-   },
-   {
-    "file": "img/process-place.jpg",
-    "cap": {
-     "vi": "Vỏ bần cùng cây được đặt vào bên trong lồng kính.",
-     "en": "The cork, with the plant, is set inside the glass case."
-    }
-   },
-   {
-    "file": "img/process-moss.jpg",
-    "cap": {
-     "vi": "Rêu sống được đặt từng mảng lên nền đá và đất, bằng nhíp.",
-     "en": "Live moss is set piece by piece onto the stone and soil, with tweezers."
-    }
-   },
-   {
-    "file": "img/process-plate.jpg",
-    "cap": {
-     "vi": "Thẻ kim loại được hoàn thiện từng góc cạnh trước khi gắn lên topper gỗ.",
-     "en": "The metal plate is finished edge by edge before it is fixed to the wooden topper."
-    }
-   }
-  ],
   "philosophyLabel": {
    "vi": "Triết lý",
    "en": "Philosophy"

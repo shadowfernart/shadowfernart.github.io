@@ -558,34 +558,6 @@ content:
         label: English
         type: text
         list: true
-    - name: processLabel
-      label: Nhãn quy trình
-      type: object
-      fields:
-      - name: vi
-        label: Tiếng Việt
-        type: string
-      - name: en
-        label: English
-        type: string
-    - name: process
-      label: Các bước quy trình
-      type: object
-      fields:
-      - name: file
-        label: Ảnh
-        type: image
-      - name: cap
-        label: Mô tả
-        type: object
-        fields:
-        - name: vi
-          label: Tiếng Việt
-          type: text
-        - name: en
-          label: English
-          type: text
-      list: true
     - name: philosophyLabel
       label: Nhãn triết lý
       type: object

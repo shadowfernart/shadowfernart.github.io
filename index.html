@@ -147,12 +147,18 @@ details.spec[open] summary:after{transform:rotate(45deg)}
 @media(max-width:900px){.exh{grid-template-columns:1fr}}
 
 /* process */
-.proc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);margin-top:clamp(64px,8vw,110px)}
+.proc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);row-gap:clamp(56px,7vw,110px);margin-top:clamp(56px,7vw,100px)}
 .proc figure{margin:0}
-.proc img{width:100%;aspect-ratio:9/16;object-fit:cover}
-.proc .n{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--accent);display:block;margin:16px 0 6px}
-.proc p{margin:0;font-size:17px;line-height:1.45}
-@media(max-width:1000px){.proc{grid-template-columns:repeat(5,72vw);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-right:calc(-1*var(--pad))}.proc figure{scroll-snap-align:start}}
+.proc img{width:100%;height:auto;display:block}
+.proc figure:nth-child(1){grid-column:1/6}
+.proc figure:nth-child(2){grid-column:8/13;margin-top:clamp(80px,14vw,240px)}
+.proc figure:nth-child(3){grid-column:2/8}
+.proc figure:nth-child(4){grid-column:9/13;margin-top:clamp(60px,10vw,180px)}
+.proc figure:nth-child(5){grid-column:4/9}
+.proc figcaption{display:flex;gap:18px;margin-top:16px;max-width:30em}
+.proc .n{font-family:var(--sans);font-size:9.5px;letter-spacing:.22em;color:var(--muted,#8a8378);white-space:nowrap;padding-top:5px}
+.proc p{margin:0;font-size:15.5px;line-height:1.5;color:var(--ink2,#cfc8bc)}
+@media(max-width:800px){.proc{grid-template-columns:1fr;row-gap:56px}.proc figure:nth-child(n){grid-column:1/-1;margin-top:0}.proc figure:nth-child(even){padding-left:18%}}
 .philo{margin-top:clamp(110px,14vw,200px)}
 .philo blockquote{margin:0;font-size:clamp(40px,5.6vw,76px);line-height:1.05;font-style:italic}
 
@@ -241,8 +247,7 @@ function render(){
 
   var S=C.studio;
   s+='<section id="studio"><div class="wrap"><div class="two"><div class="rv"><span class="lab">05 · '+esc(t(S.label))+'</span><h2>'+esc(t(S.title))+'</h2></div><div class="prose rv">'+ps(S.text)+'</div></div>'+
-     '<div style="margin-top:clamp(80px,10vw,140px)" class="rv"><span class="lab">'+esc(t(S.processLabel))+'</span></div>'+
-     '<div class="proc">'+S.process.map(function(p,i){return '<figure class="rv">'+img(p.file,t(p.cap))+'<span class="n">0'+(i+1)+'</span><p>'+esc(t(p.cap))+'</p></figure>'}).join('')+'</div>'+
+     
      '<div class="two philo"><div class="rv"><span class="lab">'+esc(t(S.philosophyLabel))+'</span><blockquote style="margin-top:22px">'+esc(t(S.philosophyTitle))+'</blockquote></div><div class="prose rv">'+ps(S.philosophy)+'</div></div></div></section><hr class="rule">';
 
   var R=C.certificate;
