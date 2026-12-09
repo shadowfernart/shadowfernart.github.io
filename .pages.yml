@@ -94,6 +94,16 @@ content:
       - name: en
         label: English
         type: string
+    - name: passport
+      label: Digital Passport
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: English
+        type: string
     - name: contact
       label: Liên hệ
       type: object
