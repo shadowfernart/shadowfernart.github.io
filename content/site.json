@@ -249,6 +249,22 @@
      }
     },
     {
+     "file": "img/whisper-shield.jpg",
+     "wide": false,
+     "cap": {
+      "vi": "Lá khiên, nhìn nghiêng",
+      "en": "Shield fronds, in profile"
+     }
+    },
+    {
+     "file": "img/whisper-seedling.jpg",
+     "wide": false,
+     "cap": {
+      "vi": "Mầm xanh mọc lên giữa rêu",
+      "en": "New growth rising through the moss"
+     }
+    },
+    {
      "file": "img/whisper-mist.jpg",
      "wide": false,
      "cap": {
@@ -353,24 +369,19 @@
    ],
    "gallery": [
     {
-     "file": "img/quiet-above.jpg",
+     "file": "img/quiet-crown.jpg",
+     "wide": false,
      "cap": {
-      "vi": "Lá khiên nhìn từ trên xuống",
-      "en": "Shield fronds from above"
+      "vi": "Lá phễu và lá sừng, nhìn từ trên",
+      "en": "Shield and antler fronds, from above"
      }
     },
     {
-     "file": "img/quiet-frond.jpg",
+     "file": "img/quiet-antler.jpg",
+     "wide": false,
      "cap": {
-      "vi": "Lá rủ mở theo ánh sáng",
-      "en": "Fertile fronds opening toward the light"
-     }
-    },
-    {
-     "file": "img/quiet-profile.jpg",
-     "cap": {
-      "vi": "Dáng nghiêng trên vỏ bần",
-      "en": "In profile on cork bark"
+      "vi": "Lá sừng bạc vươn ra khỏi vỏ bần",
+      "en": "Silver antler fronds reaching out from the cork"
      }
     },
     {
@@ -378,6 +389,29 @@
      "cap": {
       "vi": "Rêu và gỗ",
       "en": "Moss and wood"
+     }
+    },
+    {
+     "file": "img/quiet-wall.jpg",
+     "wide": false,
+     "cap": {
+      "vi": "Cây trên vách vỏ bần, rêu dưới chân",
+      "en": "The plant on its cork wall, moss below"
+     }
+    },
+    {
+     "file": "img/quiet-fern.jpg",
+     "wide": false,
+     "cap": {
+      "vi": "Dương xỉ nhỏ tự mọc bên lá khiên",
+      "en": "A small fern grown in beside the shield frond"
+     }
+    },
+    {
+     "file": "img/quiet-profile.jpg",
+     "cap": {
+      "vi": "Dáng nghiêng trên vỏ bần",
+      "en": "In profile on cork bark"
      }
     }
    ],
