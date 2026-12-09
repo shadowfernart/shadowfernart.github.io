@@ -1,0 +1,894 @@
+media:
+  input: uploads
+  output: uploads
+settings:
+  content:
+    merge: true
+content:
+- name: site
+  label: Nội dung trang Shadow Fern
+  type: file
+  path: content/site.json
+  format: json
+  fields:
+  - name: links
+    label: Đường link (Facebook, Instagram…)
+    type: object
+    fields:
+    - name: message
+      label: Link nhắn tin (Messenger)
+      type: string
+    - name: facebook
+      label: Facebook
+      type: string
+    - name: instagram
+      label: Instagram
+      type: string
+    - name: threads
+      label: Threads
+      type: string
+    - name: youtube
+      label: Kênh YouTube
+      type: string
+  - name: images
+    label: Logo & ảnh bìa
+    type: object
+    fields:
+    - name: logo
+      label: Logo
+      type: image
+    - name: hero
+      label: Ảnh bìa đầu trang
+      type: image
+    - name: seals
+      label: Ảnh con dấu / chứng nhận
+      type: object
+      list: true
+      fields:
+      - name: file
+        label: File ảnh
+        type: image
+      - name: vi
+        label: Tiếng Việt
+        type: object
+        fields:
+        - name: alt
+          label: Mô tả ảnh (alt)
+          type: string
+        - name: caption
+          label: Chú thích ảnh
+          type: string
+      - name: en
+        label: Tiếng Anh
+        type: object
+        fields:
+        - name: alt
+          label: Mô tả ảnh (alt)
+          type: string
+        - name: caption
+          label: Chú thích ảnh
+          type: string
+  - name: specLabels
+    label: Nhãn thông số (Việt/Anh)
+    type: object
+    fields:
+    - name: panel
+      label: panel
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: groupSubject
+      label: groupSubject
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: groupSpec
+      label: groupSpec
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: livingSubject
+      label: Living Subject
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: propagation
+      label: propagation
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: age
+      label: age
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: mounted
+      label: mounted
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: glassBox
+      label: glassBox
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: topper
+      label: topper
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: stand
+      label: stand
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: glass
+      label: glass
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: background
+      label: background
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: ground
+      label: ground
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: lighting
+      label: lighting
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: photoperiod
+      label: photoperiod
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: water
+      label: water
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: ventilation
+      label: ventilation
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: humidity
+      label: humidity
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: power
+      label: power
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: weight
+      label: weight
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+    - name: design
+      label: design
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: Tiếng Anh
+        type: string
+  - name: certificateLine
+    label: Dòng chứng nhận
+    type: text
+  - name: quote
+    label: Câu trích
+    type: string
+  - name: vi
+    label: Tiếng Việt
+    type: object
+    fields:
+    - name: pageTitle
+      label: Tiêu đề tab trình duyệt
+      type: string
+    - name: ui
+      label: Chữ nút & menu
+      type: object
+      fields:
+      - name: home
+        label: home
+        type: string
+      - name: logoAlt
+        label: logoAlt
+        type: string
+      - name: menu
+        label: menu
+        type: string
+      - name: language
+        label: language
+        type: string
+      - name: quote
+        label: Câu trích
+        type: string
+      - name: works
+        label: works
+        type: string
+      - name: toLight
+        label: toLight
+        type: string
+      - name: toDark
+        label: toDark
+        type: string
+    - name: nav
+      label: Menu điều hướng
+      type: object
+      fields:
+      - name: works
+        label: works
+        type: string
+      - name: about
+        label: Giới thiệu
+        type: string
+      - name: studio
+        label: Studio
+        type: string
+      - name: certificate
+        label: Chứng nhận
+        type: string
+      - name: collect
+        label: Sở hữu tác phẩm
+        type: string
+      - name: shipping
+        label: Vận chuyển
+        type: string
+      - name: connect
+        label: Liên hệ
+        type: string
+    - name: hero
+      label: Đầu trang
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: subtitle
+        label: Phụ đề
+        type: string
+      - name: button
+        label: Chữ nút
+        type: string
+      - name: imageAlt
+        label: Mô tả ảnh bìa
+        type: string
+    - name: about
+      label: Giới thiệu
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: paragraphs
+        label: Các đoạn văn
+        type: text
+        list: true
+      - name: cards
+        label: Các thẻ
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Tiêu đề
+          type: string
+        - name: text
+          label: Nội dung
+          type: string
+    - name: specs
+      label: Nhãn bảng thông số
+      type: object
+      fields:
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: series
+        label: Series
+        type: string
+      - name: number
+        label: Số hiệu
+        type: string
+      - name: subject
+        label: Loài cây
+        type: string
+      - name: completed
+        label: Hoàn thành
+        type: string
+      - name: passport
+        label: Số passport
+        type: string
+    - name: artwork
+      label: Nhãn tác phẩm
+      type: object
+      fields:
+      - name: statusLabel
+        label: statusLabel
+        type: string
+      - name: acquire
+        label: acquire
+        type: string
+    - name: certificate
+      label: Chứng nhận
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: paragraphs
+        label: Các đoạn văn
+        type: text
+        list: true
+      - name: captionPrefix
+        label: captionPrefix
+        type: string
+      - name: altPrefix
+        label: altPrefix
+        type: string
+    - name: collect
+      label: Sở hữu tác phẩm
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: steps
+        label: Các bước
+        type: string
+        list: true
+      - name: note
+        label: Ghi chú
+        type: string
+    - name: connect
+      label: Liên hệ
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: text
+        label: Nội dung
+        type: text
+      - name: message
+        label: Link nhắn tin
+        type: string
+    - name: studio
+      label: Studio
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: paragraphs
+        label: Các đoạn văn
+        type: text
+        list: true
+      - name: quote
+        label: Câu trích
+        type: string
+    - name: shipping
+      label: Vận chuyển
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: items
+        label: Các mục
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Tiêu đề
+          type: string
+        - name: text
+          label: Nội dung
+          type: text
+      - name: note
+        label: Ghi chú
+        type: string
+    - name: footer
+      label: Chân trang
+      type: string
+  - name: en
+    label: Tiếng Anh
+    type: object
+    fields:
+    - name: pageTitle
+      label: Tiêu đề tab trình duyệt
+      type: string
+    - name: ui
+      label: Chữ nút & menu
+      type: object
+      fields:
+      - name: home
+        label: home
+        type: string
+      - name: logoAlt
+        label: logoAlt
+        type: string
+      - name: menu
+        label: menu
+        type: string
+      - name: language
+        label: language
+        type: string
+      - name: quote
+        label: Câu trích
+        type: string
+      - name: works
+        label: works
+        type: string
+      - name: toLight
+        label: toLight
+        type: string
+      - name: toDark
+        label: toDark
+        type: string
+    - name: nav
+      label: Menu điều hướng
+      type: object
+      fields:
+      - name: works
+        label: works
+        type: string
+      - name: about
+        label: Giới thiệu
+        type: string
+      - name: studio
+        label: Studio
+        type: string
+      - name: certificate
+        label: Chứng nhận
+        type: string
+      - name: collect
+        label: Sở hữu tác phẩm
+        type: string
+      - name: shipping
+        label: Vận chuyển
+        type: string
+      - name: connect
+        label: Liên hệ
+        type: string
+    - name: hero
+      label: Đầu trang
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: subtitle
+        label: Phụ đề
+        type: string
+      - name: button
+        label: Chữ nút
+        type: string
+      - name: imageAlt
+        label: Mô tả ảnh bìa
+        type: string
+    - name: about
+      label: Giới thiệu
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: paragraphs
+        label: Các đoạn văn
+        type: text
+        list: true
+      - name: cards
+        label: Các thẻ
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Tiêu đề
+          type: string
+        - name: text
+          label: Nội dung
+          type: string
+    - name: specs
+      label: Nhãn bảng thông số
+      type: object
+      fields:
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: series
+        label: Series
+        type: string
+      - name: number
+        label: Số hiệu
+        type: string
+      - name: subject
+        label: Loài cây
+        type: string
+      - name: completed
+        label: Hoàn thành
+        type: string
+      - name: passport
+        label: Số passport
+        type: string
+    - name: artwork
+      label: Nhãn tác phẩm
+      type: object
+      fields:
+      - name: statusLabel
+        label: statusLabel
+        type: string
+      - name: acquire
+        label: acquire
+        type: string
+    - name: certificate
+      label: Chứng nhận
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: paragraphs
+        label: Các đoạn văn
+        type: text
+        list: true
+      - name: captionPrefix
+        label: captionPrefix
+        type: string
+      - name: altPrefix
+        label: altPrefix
+        type: string
+    - name: collect
+      label: Sở hữu tác phẩm
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: steps
+        label: Các bước
+        type: string
+        list: true
+      - name: note
+        label: Ghi chú
+        type: string
+    - name: connect
+      label: Liên hệ
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: text
+        label: Nội dung
+        type: text
+      - name: message
+        label: Link nhắn tin
+        type: string
+    - name: studio
+      label: Studio
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: paragraphs
+        label: Các đoạn văn
+        type: text
+        list: true
+      - name: quote
+        label: Câu trích
+        type: string
+    - name: shipping
+      label: Vận chuyển
+      type: object
+      fields:
+      - name: eyebrow
+        label: Dòng nhỏ trên tiêu đề
+        type: string
+      - name: title
+        label: Tiêu đề
+        type: string
+      - name: items
+        label: Các mục
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Tiêu đề
+          type: string
+        - name: text
+          label: Nội dung
+          type: text
+      - name: note
+        label: Ghi chú
+        type: string
+    - name: footer
+      label: Chân trang
+      type: string
+  - name: artworks
+    label: Tác phẩm
+    type: object
+    list: true
+    fields:
+    - name: id
+      label: Mã (viết thường, không dấu)
+      type: string
+    - name: name
+      label: Tên tác phẩm
+      type: string
+    - name: series
+      label: Series
+      type: string
+    - name: number
+      label: Số hiệu
+      type: string
+    - name: subject
+      label: Loài cây
+      type: string
+    - name: passport
+      label: Số passport
+      type: string
+    - name: certificate
+      label: Chứng nhận
+      type: string
+    - name: video
+      label: Video
+      type: object
+      fields:
+      - name: file
+        label: File ảnh
+        type: file
+      - name: poster
+        label: Ảnh chờ video
+        type: image
+      - name: vi
+        label: Tiếng Việt
+        type: object
+        fields:
+        - name: caption
+          label: Chú thích ảnh
+          type: string
+      - name: en
+        label: Tiếng Anh
+        type: object
+        fields:
+        - name: caption
+          label: Chú thích ảnh
+          type: string
+      - name: youtube
+        label: ID video YouTube
+        type: string
+    - name: vi
+      label: Tiếng Việt
+      type: object
+      fields:
+      - name: completed
+        label: Hoàn thành
+        type: string
+      - name: story
+        label: Câu chuyện
+        type: text
+      - name: status
+        label: Tình trạng
+        type: string
+      - name: price
+        label: Giá
+        type: string
+    - name: en
+      label: Tiếng Anh
+      type: object
+      fields:
+      - name: completed
+        label: Hoàn thành
+        type: string
+      - name: story
+        label: Câu chuyện
+        type: text
+      - name: status
+        label: Tình trạng
+        type: string
+      - name: price
+        label: Giá
+        type: string
+    - name: livingSubject
+      label: Living Subject
+      type: object
+      list: true
+      fields:
+      - name: key
+        label: Mã nhãn
+        type: string
+      - name: value
+        label: Giá trị (tiếng Anh)
+        type: string
+    - name: specification
+      label: Thông số kỹ thuật
+      type: object
+      list: true
+      fields:
+      - name: key
+        label: Mã nhãn
+        type: string
+      - name: value
+        label: Giá trị (tiếng Anh)
+        type: string
+    - name: images
+      label: Logo & ảnh bìa
+      type: object
+      list: true
+      fields:
+      - name: file
+        label: File ảnh
+        type: image
+      - name: place
+        label: Vị trí ảnh (top / wide / detail)
+        type: string
+      - name: vi
+        label: Tiếng Việt
+        type: object
+        fields:
+        - name: alt
+          label: Mô tả ảnh (alt)
+          type: string
+        - name: caption
+          label: Chú thích ảnh
+          type: string
+      - name: en
+        label: Tiếng Anh
+        type: object
+        fields:
+        - name: alt
+          label: Mô tả ảnh (alt)
+          type: string
+        - name: caption
+          label: Chú thích ảnh
+          type: string
