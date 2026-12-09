@@ -6,6 +6,7 @@
 <title>Shadow Fern — Living Artwork</title>
 <meta name="description" content="Shadow Fern, studio Living Artwork tại Sài Gòn. Tác phẩm nghệ thuật sống, độc bản, trong lồng kính.">
 <meta name="theme-color" content="#0c0b0a">
+<script>try{if(localStorage.getItem("sf-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://shadowfernart.com/">
@@ -186,6 +187,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 .noscript{padding:40vh 20px;text-align:center}
+
+.hdr-r{display:flex;gap:10px;align-items:center}
+.theme{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink2);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;transition:color .3s}
+.theme:hover{color:var(--ink)}
+.theme svg{width:15px;height:15px}
+html[data-theme=light]{--bg:#f3efe7;--bg2:#e9e3d7;--ink:#1c1a17;--ink2:#6a6359;--line:#1c1a1726}
+html[data-theme=light] header{background:#f3efe7f2;border-color:var(--line)}
+html[data-theme=light] nav{background:transparent}
+@media(max-width:900px){html[data-theme=light] nav{background:#f3efe7f7}}
+html[data-theme=light] .hero .ph:after{background:none}
+@media(max-width:900px){html[data-theme=light] .hero .ph:after{background:linear-gradient(0deg,var(--bg) 8%,#f3efe799 45%,#f3efe700 100%)}}
+html[data-theme=light] .cert .certs img{box-shadow:0 14px 34px #0002}
 </style>
 </head>
 <body>
@@ -193,7 +206,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <a class="brand" href="#top" aria-label="Shadow Fern"><img src="img/mark.png" alt=""><span>SHADOW FERN</span></a>
   <nav id="nav"><ul id="navul"></ul></nav>
   <div style="display:flex;gap:18px;align-items:center">
-    <button class="lang" id="lang" type="button" aria-label="Language"></button>
+    <span class="hdr-r"><button class="theme" id="theme" type="button" aria-label="Sáng / Tối"></button><button class="lang" id="lang" type="button" aria-label="Language"></button></span>
     <button class="burger" id="burger" type="button" aria-expanded="false">MENU</button>
   </div>
 </div></header>
@@ -268,6 +281,13 @@ function wire(){
   document.querySelectorAll('#nav a').forEach(function(a){ a.addEventListener('click',function(){ document.getElementById('nav').classList.remove('open'); document.getElementById('burger').setAttribute('aria-expanded','false') }) });
 }
 
+
+(function(){var H=document.documentElement,b=document.getElementById('theme'),m=document.querySelector('meta[name=theme-color]');
+var sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+var moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>';
+function set(t){if(t==='light')H.setAttribute('data-theme','light');else H.removeAttribute('data-theme');b.innerHTML=t==='light'?moon:sun;m&&m.setAttribute('content',t==='light'?'#f3efe7':'#0c0b0a');}
+var t=localStorage.getItem('sf-theme')||'dark';set(t);
+b.addEventListener('click',function(){t=t==='light'?'dark':'light';localStorage.setItem('sf-theme',t);set(t);});})();
 document.getElementById('lang').addEventListener('click',function(){ lang = lang==='vi'?'en':'vi'; localStorage.setItem('sf-lang',lang); var y=scrollY; render(); scrollTo(0,y); });
 document.getElementById('burger').addEventListener('click',function(){ var n=document.getElementById('nav'); var o=n.classList.toggle('open'); this.setAttribute('aria-expanded',o) });
 var hd=document.getElementById('hd'); var onS=function(){ hd.classList.toggle('solid', scrollY>40) }; addEventListener('scroll',onS,{passive:true}); onS();
