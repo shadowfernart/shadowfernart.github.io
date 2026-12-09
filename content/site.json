@@ -233,38 +233,6 @@
    ],
    "gallery": [
     {
-     "file": "img/whisper-light.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Lá khiên, sắc cam dưới ánh đèn",
-      "en": "Shield fronds, orange under the light"
-     }
-    },
-    {
-     "file": "img/whisper-stone.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Đá và rêu sống",
-      "en": "Stone and live moss"
-     }
-    },
-    {
-     "file": "img/whisper-shield.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Lá khiên, nhìn nghiêng",
-      "en": "Shield fronds, in profile"
-     }
-    },
-    {
-     "file": "img/whisper-seedling.jpg",
-     "wide": false,
-     "cap": {
-      "vi": "Mầm xanh mọc lên giữa rêu",
-      "en": "New growth rising through the moss"
-     }
-    },
-    {
      "file": "img/whisper-mist.jpg",
      "wide": false,
      "cap": {
@@ -273,11 +241,11 @@
      }
     },
     {
-     "file": "img/whisper-lava.jpg",
+     "file": "img/whisper-stone.jpg",
      "wide": false,
      "cap": {
-      "vi": "Đá núi lửa và rêu ở chân tác phẩm",
-      "en": "Lava rock and moss at the base"
+      "vi": "Đá và rêu sống",
+      "en": "Stone and live moss"
      }
     }
    ],
