@@ -229,6 +229,7 @@ html[data-theme=light] nav{background:transparent}
 html[data-theme=light] .hero .ph:after{background:none}
 @media(max-width:900px){html[data-theme=light] .hero .ph:after{background:linear-gradient(0deg,var(--bg) 8%,#f3efe799 45%,#f3efe700 100%)}}
 html[data-theme=light] .cert .certs img{box-shadow:0 14px 34px #0002}
+.sci{font-style:italic}
 </style>
 </head>
 <body>
@@ -305,7 +306,7 @@ function render(){
   s+='<section id="contact"><div class="wrap contact rv"><span class="lab">07 · '+esc(t(T.label))+'</span><h2 class="h2">'+esc(t(T.title))+'</h2><p>'+esc(t(T.text))+'</p><a class="btn" href="'+esc(L.message)+'" target="_blank" rel="noopener">'+esc(t(T.button))+'</a>'+
      '<div class="soc"><span class="lab" style="width:100%">'+esc(t(T.follow))+'</span>'+['facebook','instagram','threads','youtube'].filter(function(k){return L[k]}).map(function(k){return '<a href="'+esc(L[k])+'" target="_blank" rel="noopener">'+k+'</a>'}).join('')+'</div></div></section>';
 
-  document.getElementById('app').innerHTML = s;
+  document.getElementById('app').innerHTML = s.replace(/Platycerium willinckii/g,'<em class="sci">Platycerium willinckii</em>');
   wire();
 }
 
