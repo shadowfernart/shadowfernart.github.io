@@ -1,0 +1,7 @@
+.git
+.github
+wrangler.jsonc
+.assetsignore
+.pages.yml
+CNAME
+.nojekyll
