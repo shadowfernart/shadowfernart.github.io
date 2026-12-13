@@ -472,6 +472,9 @@ content:
       - name: poster
         label: Ảnh chờ video
         type: image
+      - name: sound
+        label: Có âm thanh (bấm để phát)
+        type: boolean
     - name: inSitu
       label: Ảnh trong không gian (nếu có)
       type: object

@@ -258,7 +258,9 @@
         }
       ],
       "video": {
-        "youtube": "uzeDiaU4lSk"
+        "file": "whisper_film.mp4",
+        "poster": "whisper_film_poster.jpg",
+        "sound": true
       },
       "certificate": "img/cert-whisper.jpg",
       "passport": "/whisper/"
