@@ -42,7 +42,7 @@
   },
   "hero": {
     "image": "img/whisper-frond.jpg",
-    "imageMobile": "img/whisper-frond-m.jpg",
+    "imageMobile": "img/whisper-frond.jpg",
     "eyebrow": {
       "vi": "Shadow Fern · Sài Gòn",
       "en": "Shadow Fern · Saigon"
