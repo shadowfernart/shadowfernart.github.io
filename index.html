@@ -169,12 +169,9 @@ figcaption{font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var
 .film .vp button span{width:76px;height:76px;border-radius:50%;border:1px solid #ece6da99;display:flex;align-items:center;justify-content:center;background:#0008}
 .film .vp button span:before{content:"";border-left:16px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
 .film .vp video{display:block}
-/* C&W 126: soft edges */
-.plate img{-webkit-mask-image:linear-gradient(90deg,#0000,#000 12%,#000 calc(100% - 12%),#0000),linear-gradient(0deg,#0000,#000 12%,#000 calc(100% - 12%),#0000);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#0000,#000 12%,#000 calc(100% - 12%),#0000),linear-gradient(0deg,#0000,#000 12%,#000 calc(100% - 12%),#0000);mask-composite:intersect}
-.cert>div:first-child img{-webkit-mask-image:linear-gradient(90deg,#0000,#000 7%,#000 calc(100% - 7%),#0000),linear-gradient(0deg,#0000,#000 7%,#000 calc(100% - 7%),#0000);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#0000,#000 7%,#000 calc(100% - 7%),#0000),linear-gradient(0deg,#0000,#000 7%,#000 calc(100% - 7%),#0000);mask-composite:intersect}
+/* C&W 126: film frame fits video */
 .film .frame{background:transparent;width:fit-content;max-width:100%;margin:0 auto}
-.film video{width:auto;max-width:100%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 9%,#000 calc(100% - 9%),#0000),linear-gradient(0deg,#0000,#000 9%,#000 calc(100% - 9%),#0000);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#0000,#000 9%,#000 calc(100% - 9%),#0000),linear-gradient(0deg,#0000,#000 9%,#000 calc(100% - 9%),#0000);mask-composite:intersect}
-.film .vp video[controls]{-webkit-mask-image:none;mask-image:none}
+.film video{width:auto;max-width:100%}
 
 .insitu{margin-top:clamp(64px,8vw,120px);display:grid;grid-template-columns:4fr 7fr;gap:clamp(24px,5vw,80px);align-items:end}
 .insitu img{width:100%}
