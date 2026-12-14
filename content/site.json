@@ -224,7 +224,7 @@
         },
         {
           "k": "Lighting",
-          "v": "6500K COB LED full spectrum, 24 W"
+          "v": "6500K COB LED, 24 W"
         },
         {
           "k": "Photoperiod",
@@ -323,7 +323,7 @@
         },
         {
           "k": "Display stand",
-          "v": "260 × 280 × 300 mm, wood"
+          "v": "260 × 280 × 300 mm"
         },
         {
           "k": "Background",
@@ -342,8 +342,8 @@
           "v": "14 hours a day"
         },
         {
-          "k": "At the growth point",
-          "v": "12,000–13,000 lux"
+          "k": "Light intensity",
+          "v": "5,000–28,000 lux"
         },
         {
           "k": "Weight",
