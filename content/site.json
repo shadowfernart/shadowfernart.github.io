@@ -149,6 +149,10 @@
     "number": {
       "vi": "Số hiệu",
       "en": "Number"
+    },
+    "origin": {
+      "vi": "Cảm hứng",
+      "en": "Inspiration"
     }
   },
   "artworks": [
@@ -175,18 +179,10 @@
       },
       "text": {
         "vi": [
-          "WHISPER bắt đầu từ những thân cổ thụ trong rừng nhiệt đới, nơi Platycerium bám chặt vào vỏ cây và sống trên cao, giữa ánh sáng và hơi ẩm.",
-          "Tấm vỏ bần trong lồng kính gợi lại thân cây ấy.",
-          "Vẻ đẹp của WHISPER không lộ ra ngay từ đầu.",
-          "Tác phẩm hé mở dần, qua hình dáng của từng chiếc lá và qua thời gian.",
-          "Mỗi lần quay lại, người xem sẽ thấy một điều đã khác: một chiếc lá vừa mở, một sắc cam đậm hơn dưới ánh đèn."
+          "Tác phẩm hé mở dần, qua hình dáng của từng chiếc lá và qua thời gian. Mỗi lần quay lại, người xem sẽ thấy một điều đã khác: một chiếc lá vừa mở, một sắc cam đậm hơn dưới ánh đèn."
         ],
         "en": [
-          "WHISPER begins with the ancient trunks of the tropical forest, where Platycerium cling to the bark and live high above the ground, between light and damp air.",
-          "The cork bark within the case recalls that trunk.",
-          "The beauty of WHISPER does not show itself at once.",
-          "It unfolds slowly, through the form of each frond and through time.",
-          "Return to it, and something will have changed: a frond newly opened, a deeper orange under the light."
+          "It unfolds slowly, through the form of each frond and through time. Return to it, and something will have changed: a frond newly opened, a deeper orange under the light."
         ]
       },
       "spec": [
@@ -267,7 +263,15 @@
         "sound": true
       },
       "certificate": "img/cert-whisper.jpg",
-      "passport": "/whisper/"
+      "passport": "/whisper/",
+      "lead": {
+        "vi": "Vẻ đẹp của WHISPER không lộ ra ngay từ đầu.",
+        "en": "The beauty of WHISPER does not show itself at once."
+      },
+      "origin": {
+        "vi": "WHISPER bắt đầu từ những thân cổ thụ trong rừng nhiệt đới, nơi Platycerium bám chặt vào vỏ cây và sống trên cao, giữa ánh sáng và hơi ẩm. Tấm vỏ bần trong lồng kính gợi lại thân cây ấy.",
+        "en": "WHISPER begins with the ancient trunks of the tropical forest, where Platycerium cling to the bark and live high above the ground, between light and damp air. The cork bark within the case recalls that trunk."
+      }
     },
     {
       "id": "quiet",
@@ -292,15 +296,9 @@
       },
       "text": {
         "vi": [
-          "QUIET bắt đầu từ mong muốn giữ lại trọn vẹn những khoảnh khắc đẹp nhất trong sự tĩnh lặng.",
-          "Thời gian vẫn trôi, và vẻ đẹp ấy được giữ lại theo từng tháng năm.",
-          "QUIET là khoảnh khắc chuyển mình vô hình giữa nghỉ ngơi và sinh trưởng.",
           "Tác phẩm nhắc rằng thiên nhiên không chạy đua với thời gian, nhưng tạo ra vẻ đẹp mà chính thời gian không thể thay thế."
         ],
         "en": [
-          "QUIET begins with a wish to hold the finest moments whole, in stillness.",
-          "Time moves on, and that beauty is kept, season after season.",
-          "QUIET represents the invisible transition between rest and growth.",
           "It reminds us that nature does not compete with time, yet creates beauty that time itself cannot replace."
         ]
       },
@@ -380,7 +378,15 @@
         "poster": "quiet_loop_poster.jpg"
       },
       "certificate": "img/cert-quiet.jpg",
-      "passport": "/quiet/"
+      "passport": "/quiet/",
+      "lead": {
+        "vi": "QUIET là khoảnh khắc chuyển mình vô hình giữa nghỉ ngơi và sinh trưởng.",
+        "en": "QUIET represents the invisible transition between rest and growth."
+      },
+      "origin": {
+        "vi": "QUIET bắt đầu từ mong muốn giữ lại trọn vẹn những khoảnh khắc đẹp nhất trong sự tĩnh lặng. Thời gian vẫn trôi, và vẻ đẹp ấy được giữ lại theo từng tháng năm.",
+        "en": "QUIET begins with a wish to hold the finest moments whole, in stillness. Time moves on, and that beauty is kept, season after season."
+      }
     }
   ],
   "exhibitions": {

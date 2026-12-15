@@ -307,6 +307,16 @@ content:
     label: Nhãn tường (chữ chung)
     type: object
     fields:
+    - name: origin
+      label: Nhãn Cảm hứng
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: English
+        type: string
     - name: artist
       label: Nghệ sĩ
       type: object
@@ -418,6 +428,16 @@ content:
       - name: en
         label: English
         type: string
+    - name: lead
+      label: Câu cần nhớ (chữ lớn)
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: text
+      - name: en
+        label: English
+        type: text
     - name: text
       label: Lời tác phẩm
       type: object
@@ -430,6 +450,16 @@ content:
         label: English
         type: text
         list: true
+    - name: origin
+      label: Cảm hứng
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: text
+      - name: en
+        label: English
+        type: text
     - name: spec
       label: Thông số (tiếng Anh)
       type: object
