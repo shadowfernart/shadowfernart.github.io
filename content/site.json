@@ -387,6 +387,16 @@
       }
     }
   ],
+  "upcoming": [
+    {
+      "series": "Rock Series",
+      "link": "/echo/",
+      "label": {
+        "vi": "Sắp ra mắt",
+        "en": "Coming Soon"
+      }
+    }
+  ],
   "exhibitions": {
     "label": {
       "vi": "Triển lãm",

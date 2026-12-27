@@ -526,6 +526,27 @@ content:
       label: Ảnh chứng nhận
       type: image
     list: true
+  - name: upcoming
+    label: Series sắp ra mắt (menu)
+    type: object
+    list: true
+    fields:
+    - name: series
+      label: Tên series
+      type: string
+    - name: link
+      label: Link trang
+      type: string
+    - name: label
+      label: Chữ hiện khi bấm vào
+      type: object
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        type: string
+      - name: en
+        label: English
+        type: string
   - name: exhibitions
     label: 04 Triển lãm
     type: object
