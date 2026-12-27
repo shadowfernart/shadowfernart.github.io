@@ -534,6 +534,9 @@ content:
     - name: series
       label: Tên series
       type: string
+    - name: name
+      label: Tên tác phẩm (để trống nếu chưa công bố)
+      type: string
     - name: link
       label: Link trang
       type: string
